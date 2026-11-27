@@ -5,6 +5,7 @@ Usage:  python3 check_lengths.py <file.md>
 
 Each verse is a "## ..." block with bold language labels such as **English** or **Thai (Claude draft)**.
 Characters are counted with spaces and punctuation; line breaks count as one space.
+A one-line source name under the label (e.g. "Dhammapada 271–272") is not counted.
 The Pali section is only reported, never flagged, because the source may be long.
 """
 import re, sys
@@ -17,7 +18,12 @@ for blk in text.split("\n## ")[1:]:
         label = m.group(1).strip()
         if label.split()[0] in ("Source:", "Speaker:", "Theme:"):
             continue
-        n = len(re.sub(r"\s+", " ", m.group(2)).strip())
+        body = m.group(2).strip("\n")
+        first, _, rest = body.partition("\n\n")
+        # a one-line source name such as "Dhammapada 271–272" before the verse is not part of the verse
+        if rest and "\n" not in first and len(first) <= 40 and re.search(r"[\d๐-๙၀-၉०-९]$", first):
+            body = rest
+        n = len(re.sub(r"\s+", " ", body).strip())
         if label.startswith("Pali"):
             if n > LIMIT:
                 print(f"{head}: Pali {n} (source, allowed)")

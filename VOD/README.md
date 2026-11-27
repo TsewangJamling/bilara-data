@@ -128,4 +128,6 @@ Languages and sources:
 
 Length rule: a verse in any translation is at most **350 characters** (spaces and punctuation counted). The Pali may be longer when the verse needs it to feel complete. If a translation runs over by a few characters, Claude shortens it and keeps the meaning. A verse whose repo translations are over the limit gets a `> ⚠ over 350 characters` line on the board (only dhp137–140 does).
 
+Letter style: in the Week notes, every line of the English and Vietnamese begins with a capital letter. `Segments.md` and `Board.md` keep the repo's text exactly as it is.
+
 Adding another text later (Udāna, Itivuttaka ...): ask Claude to run the same stages with the new text.

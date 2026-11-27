@@ -9,7 +9,7 @@ Mark a day you reject with:  `> ✘ rejected`  (next rebuild moves it to Rejecte
 
 # Week 1
 
-## Day 1 · dhp271–272 · Path to Freedom
+## Day 1 · Dhammapada 271–272 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp271–272](https://suttacentral.net/dhp256-272/en/sujato#dhp271:1)
 **Speaker:** The Buddha · occasion: Sambahulasīlādisampannabhikkhuvatthu
@@ -50,7 +50,7 @@ Khi lậu hoặc chưa diệt.
 
 ---
 
-## Day 2 · dhp123 · Virtue & Conduct
+## Day 2 · Dhammapada 123 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp123](https://suttacentral.net/dhp116-128/en/sujato#dhp123:1)
 **Speaker:** The Buddha · occasion: Mahādhanavāṇijavatthu
@@ -76,7 +76,7 @@ Hãy tránh ác như vậy.
 
 ---
 
-## Day 3 · dhp361 · Self-mastery
+## Day 3 · Dhammapada 361 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp361](https://suttacentral.net/dhp360-382/en/sujato#dhp361:1)
 **Speaker:** The Buddha
@@ -108,7 +108,7 @@ Thoát được mọi khổ đau.
 
 ---
 
-## Day 4 · dhp393 · True Worth
+## Day 4 · Dhammapada 393 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp393](https://suttacentral.net/dhp383-423/en/sujato#dhp393:1)
 **Speaker:** The Buddha · occasion: Jaṭilabrāhmaṇavatthu
@@ -134,7 +134,7 @@ Mới gọi Bà-la-môn.
 
 ---
 
-## Day 5 · dhp348 · Contentment & Letting go
+## Day 5 · Dhammapada 348 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp348](https://suttacentral.net/dhp334-359/en/sujato#dhp348:1)
 **Speaker:** The Buddha · occasion: Uggasenavatthu
@@ -160,7 +160,7 @@ Chớ vướng tại sanh già.
 
 ---
 
-## Day 6 · dhp118 · Karma
+## Day 6 · Dhammapada 118 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp118](https://suttacentral.net/dhp116-128/en/sujato#dhp118:1)
 **Speaker:** The Buddha · occasion: Lājadevadhītāvatthu
@@ -186,7 +186,7 @@ Chứa thiện, được an lạc.
 
 ---
 
-## Day 7 · dhp324 · Craving
+## Day 7 · Dhammapada 324 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp324](https://suttacentral.net/dhp320-333/en/sujato#dhp324:1)
 **Speaker:** The Buddha · occasion: Parijiṇṇabrāhmaṇaputtavatthu
@@ -214,7 +214,7 @@ Voi nhớ đến rừng voi.
 
 # Week 2
 
-## Day 8 · dhp86 · Path to Freedom
+## Day 8 · Dhammapada 86 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp86](https://suttacentral.net/dhp76-89/en/sujato#dhp86:1)
 **Speaker:** The Buddha
@@ -240,7 +240,7 @@ Vượt ma lực khó thoát.
 
 ---
 
-## Day 9 · dhp246–247 · Virtue & Conduct
+## Day 9 · Dhammapada 246–247 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp246–247](https://suttacentral.net/dhp235-255/en/sujato#dhp246:1)
 **Speaker:** The Buddha · occasion: Pañcaupāsakavatthu
@@ -281,7 +281,7 @@ Tự đào bới gốc mình.
 
 ---
 
-## Day 10 · dhp50 · Self-mastery
+## Day 10 · Dhammapada 50 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp50](https://suttacentral.net/dhp44-59/en/sujato#dhp50:1)
 **Speaker:** The Buddha · occasion: Pāveyyaājīvakavatthu
@@ -307,7 +307,7 @@ Có làm hay không làm.
 
 ---
 
-## Day 11 · dhp394 · True Worth
+## Day 11 · Dhammapada 394 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp394](https://suttacentral.net/dhp383-423/en/sujato#dhp394:1)
 **Speaker:** The Buddha · occasion: Kuhakabrāhmaṇavatthu
@@ -333,7 +333,7 @@ Ngoài mặt đánh bóng suông.
 
 ---
 
-## Day 12 · dhp421 · Contentment & Letting go
+## Day 12 · Dhammapada 421 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp421](https://suttacentral.net/dhp383-423/en/sujato#dhp421:1)
 **Speaker:** The Buddha · occasion: Dhammadinnāttherīvatthu
@@ -359,7 +359,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 13 · dhp15 · Karma
+## Day 13 · Dhammapada 15 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp15](https://suttacentral.net/dhp1-20/en/sujato#dhp15:1)
 **Speaker:** The Buddha · occasion: Cundasūkarikavatthu
@@ -385,7 +385,7 @@ Thấy nghiệp uế mình làm.
 
 ---
 
-## Day 14 · dhp337 · Craving
+## Day 14 · Dhammapada 337 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp337](https://suttacentral.net/dhp334-359/en/sujato#dhp337:1)
 **Speaker:** The Buddha
@@ -419,7 +419,7 @@ Như dòng nước cỏ lau.
 
 # Week 3
 
-## Day 15 · dhp411 · Path to Freedom
+## Day 15 · Dhammapada 411 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp411](https://suttacentral.net/dhp383-423/en/sujato#dhp411:1)
 **Speaker:** The Buddha · occasion: Mahāmoggallānattheravatthu
@@ -445,7 +445,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 16 · dhp84 · Virtue & Conduct
+## Day 16 · Dhammapada 84 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp84](https://suttacentral.net/dhp76-89/en/sujato#dhp84:1)
 **Speaker:** The Buddha · occasion: Dhammikattheravatthu
@@ -471,7 +471,7 @@ Vị ấy thật trì giới, Có trí tuệ, đúng pháp.
 
 ---
 
-## Day 17 · dhp7 · Self-mastery
+## Day 17 · Dhammapada 7 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp7](https://suttacentral.net/dhp1-20/en/sujato#dhp7:1)
 **Speaker:** The Buddha · occasion: Mahākāḷattheravatthu
@@ -503,7 +503,7 @@ như cây yếu trước gió.
 
 ---
 
-## Day 18 · dhp268–269 · True Worth
+## Day 18 · Dhammapada 268–269 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp268–269](https://suttacentral.net/dhp256-272/en/sujato#dhp268:1)
 **Speaker:** The Buddha · occasion: Titthiyavatthu
@@ -544,7 +544,7 @@ Mới được gọi ẩn sĩ.
 
 ---
 
-## Day 19 · dhp71 · Karma
+## Day 19 · Dhammapada 71 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp71](https://suttacentral.net/dhp60-75/en/sujato#dhp71:1)
 **Speaker:** The Buddha · occasion: Ahipetavatthu
@@ -570,7 +570,7 @@ Như lửa tro che đậy.
 
 ---
 
-## Day 20 · dhp418 · Contentment & Letting go
+## Day 20 · Dhammapada 418 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp418](https://suttacentral.net/dhp383-423/en/sujato#dhp418:1)
 **Speaker:** The Buddha · occasion: Naṭaputtakattheravatthu
@@ -596,7 +596,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 21 · dhp283 · Craving
+## Day 21 · Dhammapada 283 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp283](https://suttacentral.net/dhp273-289/en/sujato#dhp283:1)
 **Speaker:** The Buddha · occasion: Pañcamahallakabhikkhuvatthu
@@ -624,7 +624,7 @@ Tỷ kheo, hãy tịch mịch.
 
 # Week 4
 
-## Day 22 · dhp89 · Path to Freedom
+## Day 22 · Dhammapada 89 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp89](https://suttacentral.net/dhp76-89/en/sujato#dhp89:1)
 **Speaker:** The Buddha
@@ -656,7 +656,7 @@ Sống tịch tịnh ở đời.
 
 ---
 
-## Day 23 · dhp110 · Virtue & Conduct
+## Day 23 · Dhammapada 110 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp110](https://suttacentral.net/dhp100-115/en/sujato#dhp110:1)
 **Speaker:** The Buddha · occasion: Saṅkiccasāmaṇeravatthu
@@ -682,7 +682,7 @@ Trì giới, tu thiền định.
 
 ---
 
-## Day 24 · dhp375 · Self-mastery
+## Day 24 · Dhammapada 375 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp375](https://suttacentral.net/dhp360-382/en/sujato#dhp375:1)
 **Speaker:** The Buddha
@@ -708,7 +708,7 @@ Gìn giữ căn bản giới,
 
 ---
 
-## Day 25 · dhp264 · True Worth
+## Day 25 · Dhammapada 264 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp264](https://suttacentral.net/dhp256-272/en/sujato#dhp264:1)
 **Speaker:** The Buddha · occasion: Hatthakavatthu
@@ -734,7 +734,7 @@ Sao được gọi Sa-môn?
 
 ---
 
-## Day 26 · dhp127 · Karma
+## Day 26 · Dhammapada 127 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp127](https://suttacentral.net/dhp116-128/en/sujato#dhp127:1)
 **Speaker:** The Buddha · occasion: Tayojanavatthu
@@ -760,7 +760,7 @@ Trốn được quả ác nghiệp.
 
 ---
 
-## Day 27 · dhp401 · Contentment & Letting go
+## Day 27 · Dhammapada 401 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp401](https://suttacentral.net/dhp383-423/en/sujato#dhp401:1)
 **Speaker:** The Buddha · occasion: Uppalavaṇṇāttherīvatthu
@@ -786,7 +786,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 28 · dhp284 · Craving
+## Day 28 · Dhammapada 284 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp284](https://suttacentral.net/dhp273-289/en/sujato#dhp284:1)
 **Speaker:** The Buddha
@@ -814,7 +814,7 @@ Như bò con vú mẹ.
 
 # Week 5
 
-## Day 29 · dhp114 · Path to Freedom
+## Day 29 · Dhammapada 114 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp114](https://suttacentral.net/dhp100-115/en/sujato#dhp114:1)
 **Speaker:** The Buddha · occasion: Kisāgotamīvatthu
@@ -840,7 +840,7 @@ Thấy được câu bất tử.
 
 ---
 
-## Day 30 · dhp176 · Virtue & Conduct
+## Day 30 · Dhammapada 176 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp176](https://suttacentral.net/dhp167-178/en/sujato#dhp176:1)
 **Speaker:** The Buddha · occasion: Ciñcamāṇavikāvatthu
@@ -866,7 +866,7 @@ Không ác nào không làm.
 
 ---
 
-## Day 31 · dhp103 · Self-mastery
+## Day 31 · Dhammapada 103 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp103](https://suttacentral.net/dhp100-115/en/sujato#dhp103:1)
 **Speaker:** The Buddha
@@ -892,7 +892,7 @@ Thật chiến thắng tối thượng.
 
 ---
 
-## Day 32 · dhp388 · True Worth
+## Day 32 · Dhammapada 388 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp388](https://suttacentral.net/dhp383-423/en/sujato#dhp388:1)
 **Speaker:** The Buddha · occasion: Aññatarabrāhmaṇapabbajitavatthu
@@ -918,7 +918,7 @@ Nên gọi bậc xuất gia.
 
 ---
 
-## Day 33 · dhp173 · Karma
+## Day 33 · Dhammapada 173 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp173](https://suttacentral.net/dhp167-178/en/sujato#dhp173:1)
 **Speaker:** The Buddha · occasion: Aṅgulimālattheravatthu
@@ -944,7 +944,7 @@ Như trăng thoát mây che.
 
 ---
 
-## Day 34 · dhp213 · Contentment & Letting go
+## Day 34 · Dhammapada 213 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp213](https://suttacentral.net/dhp209-220/en/sujato#dhp213:1)
 **Speaker:** The Buddha · occasion: Visākhāvatthu
@@ -970,7 +970,7 @@ Không sầu, đâu sợ hãi?
 
 ---
 
-## Day 35 · dhp187 · Craving
+## Day 35 · Dhammapada 187 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp187](https://suttacentral.net/dhp179-196/en/sujato#dhp187:1)
 **Speaker:** The Buddha
@@ -998,7 +998,7 @@ Chỉ ưa thích ái diệt.
 
 # Week 6
 
-## Day 36 · dhp414 · Path to Freedom
+## Day 36 · Dhammapada 414 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp414](https://suttacentral.net/dhp383-423/en/sujato#dhp414:1)
 **Speaker:** The Buddha · occasion: Sīvalittheravatthu
@@ -1030,7 +1030,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 37 · dhp109 · Virtue & Conduct
+## Day 37 · Dhammapada 109 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp109](https://suttacentral.net/dhp100-115/en/sujato#dhp109:1)
 **Speaker:** The Buddha · occasion: Āyuvaḍḍhanakumāravatthu
@@ -1056,7 +1056,7 @@ Thọ, sắc, lạc, sức mạnh.
 
 ---
 
-## Day 38 · dhp380 · Self-mastery
+## Day 38 · Dhammapada 380 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp380](https://suttacentral.net/dhp360-382/en/sujato#dhp380:1)
 **Speaker:** The Buddha
@@ -1085,7 +1085,7 @@ Như khách buôn ngựa hiền.
 
 ---
 
-## Day 39 · dhp353 · True Worth
+## Day 39 · Dhammapada 353 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp353](https://suttacentral.net/dhp334-359/en/sujato#dhp353:1)
 **Speaker:** The Buddha · occasion: Upakājīvakavatthu
@@ -1111,7 +1111,7 @@ Ta từ bỏ tất cả Ái diệt, tự giải thoát.
 
 ---
 
-## Day 40 · dhp285 · Contentment & Letting go
+## Day 40 · Dhammapada 285 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp285](https://suttacentral.net/dhp273-289/en/sujato#dhp285:1)
 **Speaker:** The Buddha · occasion: Suvaṇṇakārattheravatthu
@@ -1137,7 +1137,7 @@ Niết-bàn, Thiện Thệ dạy.
 
 ---
 
-## Day 41 · dhp122 · Karma
+## Day 41 · Dhammapada 122 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp122](https://suttacentral.net/dhp116-128/en/sujato#dhp122:1)
 **Speaker:** The Buddha · occasion: Biḷālapādakaseṭṭhivatthu
@@ -1169,7 +1169,7 @@ Do chất chứa dần dần.
 
 ---
 
-## Day 42 · dhp416 · Craving
+## Day 42 · Dhammapada 416 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp416](https://suttacentral.net/dhp383-423/en/sujato#dhp416:1)
 **Speaker:** The Buddha · occasion: Jaṭilattheravatthu
@@ -1206,7 +1206,7 @@ Ta gọi Bà-la-môn.
 
 # Week 7
 
-## Day 43 · dhp85 · Path to Freedom
+## Day 43 · Dhammapada 85 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp85](https://suttacentral.net/dhp76-89/en/sujato#dhp85:1)
 **Speaker:** The Buddha · occasion: Dhammassavanattheravatthu
@@ -1232,7 +1232,7 @@ Xuôi ngược chạy bờ này.
 
 ---
 
-## Day 44 · dhp49 · Virtue & Conduct
+## Day 44 · Dhammapada 49 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp49](https://suttacentral.net/dhp44-59/en/sujato#dhp49:1)
 **Speaker:** The Buddha · occasion: Macchariyakosiyaseṭṭhivatthu
@@ -1258,7 +1258,7 @@ Bậc Thánh đi vào làng.
 
 ---
 
-## Day 45 · dhp391 · Self-mastery
+## Day 45 · Dhammapada 391 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp391](https://suttacentral.net/dhp383-423/en/sujato#dhp391:1)
 **Speaker:** The Buddha · occasion: Mahāpajāpatigotamīvatthu
@@ -1284,7 +1284,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 46 · dhp351 · True Worth
+## Day 46 · Dhammapada 351 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp351](https://suttacentral.net/dhp334-359/en/sujato#dhp351:1)
 **Speaker:** The Buddha · occasion: Māravatthu
@@ -1310,7 +1310,7 @@ Thân này thân cuối cùng.
 
 ---
 
-## Day 47 · dhp126 · Karma
+## Day 47 · Dhammapada 126 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp126](https://suttacentral.net/dhp116-128/en/sujato#dhp126:1)
 **Speaker:** The Buddha · occasion: Maṇikārakulūpakatissattheravatthu
@@ -1336,7 +1336,7 @@ Vô lậu chứng Niết-bàn.
 
 ---
 
-## Day 48 · dhp99 · Contentment & Letting go
+## Day 48 · Dhammapada 99 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp99](https://suttacentral.net/dhp90-99/en/sujato#dhp99:1)
 **Speaker:** The Buddha · occasion: Aññataraitthivatthu
@@ -1362,7 +1362,7 @@ Vì không tìm dục lạc.
 
 ---
 
-## Day 49 · dhp215 · Craving
+## Day 49 · Dhammapada 215 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp215](https://suttacentral.net/dhp209-220/en/sujato#dhp215:1)
 **Speaker:** The Buddha · occasion: Anitthigandhakumāravatthu
@@ -1390,7 +1390,7 @@ Không sầu, đâu sợ hãi?
 
 # Week 8
 
-## Day 50 · dhp92 · Path to Freedom
+## Day 50 · Dhammapada 92 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp92](https://suttacentral.net/dhp90-99/en/sujato#dhp92:1)
 **Speaker:** The Buddha · occasion: Belaṭṭhasīsattheravatthu
@@ -1422,7 +1422,7 @@ Hướng chúng đi khó tìm.
 
 ---
 
-## Day 51 · dhp56 · Virtue & Conduct
+## Day 51 · Dhammapada 56 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp56](https://suttacentral.net/dhp44-59/en/sujato#dhp56:1)
 **Speaker:** The Buddha · occasion: Mahākassapattherapiṇḍapātadinnavatthu
@@ -1448,7 +1448,7 @@ Tối thượng tỏa Thiên giới.
 
 ---
 
-## Day 52 · dhp8 · Self-mastery
+## Day 52 · Dhammapada 8 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp8](https://suttacentral.net/dhp1-20/en/sujato#dhp8:1)
 **Speaker:** The Buddha
@@ -1480,7 +1480,7 @@ Như núi đá, trước gió.
 
 ---
 
-## Day 53 · dhp229–230 · True Worth
+## Day 53 · Dhammapada 229–230 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp229–230](https://suttacentral.net/dhp221-234/en/sujato#dhp229:1)
 **Speaker:** The Buddha
@@ -1521,7 +1521,7 @@ Phạm Thiên cũng tán dương.
 
 ---
 
-## Day 54 · dhp125 · Karma
+## Day 54 · Dhammapada 125 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp125](https://suttacentral.net/dhp116-128/en/sujato#dhp125:1)
 **Speaker:** The Buddha · occasion: Kokasunakhaluddakavatthu
@@ -1547,7 +1547,7 @@ Như ngược gió tung bụi.
 
 ---
 
-## Day 55 · dhp203 · Contentment & Letting go
+## Day 55 · Dhammapada 203 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp203](https://suttacentral.net/dhp197-208/en/sujato#dhp203:1)
 **Speaker:** The Buddha · occasion: Ekaupāsakavatthu
@@ -1573,7 +1573,7 @@ Niết-bàn, lạc tối thượng.
 
 ---
 
-## Day 56 · dhp343 · Craving
+## Day 56 · Dhammapada 343 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp343](https://suttacentral.net/dhp334-359/en/sujato#dhp343:1)
 **Speaker:** The Buddha
@@ -1601,7 +1601,7 @@ Nên nhiếp phục ái dục.
 
 # Week 9
 
-## Day 57 · dhp57 · Path to Freedom
+## Day 57 · Dhammapada 57 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp57](https://suttacentral.net/dhp44-59/en/sujato#dhp57:1)
 **Speaker:** The Buddha · occasion: Godhikattheraparinibbānavatthu
@@ -1627,7 +1627,7 @@ Chánh trí, chơn giải thoát,
 
 ---
 
-## Day 58 · dhp309 · Virtue & Conduct
+## Day 58 · Dhammapada 309 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp309](https://suttacentral.net/dhp306-319/en/sujato#dhp309:1)
 **Speaker:** The Buddha · occasion: Khemakaseṭṭhiputtavatthu
@@ -1653,7 +1653,7 @@ Bị chê là thứ ba, Ðọa địa ngục, thứ bốn.
 
 ---
 
-## Day 59 · dhp94 · Self-mastery
+## Day 59 · Dhammapada 94 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp94](https://suttacentral.net/dhp90-99/en/sujato#dhp94:1)
 **Speaker:** The Buddha · occasion: Mahākaccāyanattheravatthu
@@ -1679,7 +1679,7 @@ Người vậy, Chư Thiên mến.
 
 ---
 
-## Day 60 · dhp258 · True Worth
+## Day 60 · Dhammapada 258 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp258](https://suttacentral.net/dhp256-272/en/sujato#dhp258:1)
 **Speaker:** The Buddha · occasion: Chabbaggiyavatthu
@@ -1705,7 +1705,7 @@ Thật đáng gọi bậc Trí.
 
 ---
 
-## Day 61 · dhp415 · Contentment & Letting go
+## Day 61 · Dhammapada 415 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp415](https://suttacentral.net/dhp383-423/en/sujato#dhp415:1)
 **Speaker:** The Buddha · occasion: Sundarasamuddattheravatthu
@@ -1731,7 +1731,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 62 · dhp16 · Karma
+## Day 62 · Dhammapada 16 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp16](https://suttacentral.net/dhp1-20/en/sujato#dhp16:1)
 **Speaker:** The Buddha · occasion: Dhammikaupāsakavatthu
@@ -1757,7 +1757,7 @@ Thấy nghiệp tịnh mình làm.
 
 ---
 
-## Day 63 · dhp81 · Wisdom
+## Day 63 · Dhammapada 81 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp81](https://suttacentral.net/dhp76-89/en/sujato#dhp81:1)
 **Speaker:** The Buddha · occasion: Lakuṇḍakabhaddiyattheravatthu
@@ -1785,7 +1785,7 @@ Người trí không giao động.
 
 # Week 10
 
-## Day 64 · dhp154 · Path to Freedom
+## Day 64 · Dhammapada 154 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp154](https://suttacentral.net/dhp146-156/en/sujato#dhp154:1)
 **Speaker:** The Buddha
@@ -1817,7 +1817,7 @@ Tham ái thảy tiêu vong.
 
 ---
 
-## Day 65 · dhp409 · Virtue & Conduct
+## Day 65 · Dhammapada 409 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp409](https://suttacentral.net/dhp383-423/en/sujato#dhp409:1)
 **Speaker:** The Buddha · occasion: Aññatarattheravatthu
@@ -1843,7 +1843,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 66 · dhp159 · Self-mastery
+## Day 66 · Dhammapada 159 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp159](https://suttacentral.net/dhp157-166/en/sujato#dhp159:1)
 **Speaker:** The Buddha · occasion: Padhānikatissattheravatthu
@@ -1869,7 +1869,7 @@ Khó thay tự điều phục!
 
 ---
 
-## Day 67 · dhp265 · True Worth
+## Day 67 · Dhammapada 265 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp265](https://suttacentral.net/dhp256-272/en/sujato#dhp265:1)
 **Speaker:** The Buddha
@@ -1895,7 +1895,7 @@ Vì lắng dịu ác pháp,
 
 ---
 
-## Day 68 · dhp220 · Karma
+## Day 68 · Dhammapada 220 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp220](https://suttacentral.net/dhp209-220/en/sujato#dhp220:1)
 **Speaker:** The Buddha
@@ -1921,7 +1921,7 @@ Như thân nhân, đón chào.
 
 ---
 
-## Day 69 · dhp199 · Contentment & Letting go
+## Day 69 · Dhammapada 199 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp199](https://suttacentral.net/dhp197-208/en/sujato#dhp199:1)
 **Speaker:** The Buddha
@@ -1947,7 +1947,7 @@ Ta sống, không rộn ràng.
 
 ---
 
-## Day 70 · dhp347 · Craving
+## Day 70 · Dhammapada 347 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp347](https://suttacentral.net/dhp334-359/en/sujato#dhp347:1)
 **Speaker:** The Buddha · occasion: Khemātherīvatthu
@@ -1975,7 +1975,7 @@ Bỏ mọi khổ, không màng.
 
 # Week 11
 
-## Day 71 · dhp273 · Path to Freedom
+## Day 71 · Dhammapada 273 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp273](https://suttacentral.net/dhp273-289/en/sujato#dhp273:1)
 **Speaker:** The Buddha · occasion: Pañcasatabhikkhuvatthu
@@ -2001,7 +2001,7 @@ Giữa các loài hai chân, Pháp nhãn, người thù thắng.
 
 ---
 
-## Day 72 · dhp332 · Virtue & Conduct
+## Day 72 · Dhammapada 332 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp332](https://suttacentral.net/dhp320-333/en/sujato#dhp332:1)
 **Speaker:** The Buddha
@@ -2027,7 +2027,7 @@ Vui thay, kính Hiền Thánh.
 
 ---
 
-## Day 73 · dhp281 · Self-mastery
+## Day 73 · Dhammapada 281 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp281](https://suttacentral.net/dhp273-289/en/sujato#dhp281:1)
 **Speaker:** The Buddha · occasion: Sūkarapetavatthu
@@ -2053,7 +2053,7 @@ Chứng đạo thánh nhân dạy.
 
 ---
 
-## Day 74 · dhp217 · True Worth
+## Day 74 · Dhammapada 217 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp217](https://suttacentral.net/dhp209-220/en/sujato#dhp217:1)
 **Speaker:** The Buddha · occasion: Pañcasatadārakavatthu
@@ -2079,7 +2079,7 @@ Tự làm công việc mình,
 
 ---
 
-## Day 75 · dhp237 · Impermanence & Death
+## Day 75 · Dhammapada 237 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp237](https://suttacentral.net/dhp235-255/en/sujato#dhp237:1)
 **Speaker:** The Buddha
@@ -2105,7 +2105,7 @@ Giữa đường không nơi nghỉ,
 
 ---
 
-## Day 76 · dhp341 · Craving
+## Day 76 · Dhammapada 341 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp341](https://suttacentral.net/dhp334-359/en/sujato#dhp341:1)
 **Speaker:** The Buddha
@@ -2131,7 +2131,7 @@ Chúng vẫn phải sanh già.
 
 ---
 
-## Day 77 · dhp69 · Karma
+## Day 77 · Dhammapada 69 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp69](https://suttacentral.net/dhp60-75/en/sujato#dhp69:1)
 **Speaker:** The Buddha · occasion: Uppalavaṇṇattherīvatthu
@@ -2159,7 +2159,7 @@ Người ngu chịu khổ đau.
 
 # Week 12
 
-## Day 78 · dhp90 · Path to Freedom
+## Day 78 · Dhammapada 90 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp90](https://suttacentral.net/dhp90-99/en/sujato#dhp90:1)
 **Speaker:** The Buddha · occasion: Jīvakapañhavatthu
@@ -2185,7 +2185,7 @@ Vị ấy không nhiệt não.
 
 ---
 
-## Day 79 · dhp169 · Virtue & Conduct
+## Day 79 · Dhammapada 169 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp169](https://suttacentral.net/dhp167-178/en/sujato#dhp169:1)
 **Speaker:** The Buddha
@@ -2211,7 +2211,7 @@ Cả đời này, đời sau.
 
 ---
 
-## Day 80 · dhp252 · Self-mastery
+## Day 80 · Dhammapada 252 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp252](https://suttacentral.net/dhp235-255/en/sujato#dhp252:1)
 **Speaker:** The Buddha · occasion: Meṇḍakaseṭṭhivatthu
@@ -2243,7 +2243,7 @@ Như kẻ gian dấu bài.
 
 ---
 
-## Day 81 · dhp98 · True Worth
+## Day 81 · Dhammapada 98 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp98](https://suttacentral.net/dhp90-99/en/sujato#dhp98:1)
 **Speaker:** The Buddha · occasion: Khadiravaniyarevatattheravatthu
@@ -2269,7 +2269,7 @@ La-hán trú chỗ nào,
 
 ---
 
-## Day 82 · dhp72 · Fools & Ignorance
+## Day 82 · Dhammapada 72 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp72](https://suttacentral.net/dhp60-75/en/sujato#dhp72:1)
 **Speaker:** The Buddha · occasion: Saṭṭhikūṭapetavatthu
@@ -2295,7 +2295,7 @@ Vận may bị tổn hại,
 
 ---
 
-## Day 83 · dhp46 · Impermanence & Death
+## Day 83 · Dhammapada 46 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp46](https://suttacentral.net/dhp44-59/en/sujato#dhp46:1)
 **Speaker:** The Buddha · occasion: Marīcikammaṭṭhānikabhikkhuvatthu
@@ -2321,7 +2321,7 @@ Vượt tầm mắt Thần chết.
 
 ---
 
-## Day 84 · dhp410 · Contentment & Letting go
+## Day 84 · Dhammapada 410 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp410](https://suttacentral.net/dhp383-423/en/sujato#dhp410:1)
 **Speaker:** The Buddha · occasion: Sāriputtattheravatthu
@@ -2349,7 +2349,7 @@ Ta gọi Bà-la-môn.
 
 # Week 13
 
-## Day 85 · dhp397 · Path to Freedom
+## Day 85 · Dhammapada 397 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp397](https://suttacentral.net/dhp383-423/en/sujato#dhp397:1)
 **Speaker:** The Buddha · occasion: Uggasenaseṭṭhiputtavatthu
@@ -2375,7 +2375,7 @@ Ta gọi Bà-la-môn
 
 ---
 
-## Day 86 · dhp54 · Virtue & Conduct
+## Day 86 · Dhammapada 54 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp54](https://suttacentral.net/dhp44-59/en/sujato#dhp54:1)
 **Speaker:** The Buddha · occasion: Ānandattherapañhavatthu
@@ -2401,7 +2401,7 @@ Chỉ có bậc chân nhân Toả khắp mọi phương trời.
 
 ---
 
-## Day 87 · dhp305 · Self-mastery
+## Day 87 · Dhammapada 305 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp305](https://suttacentral.net/dhp290-305/en/sujato#dhp305:1)
 **Speaker:** The Buddha · occasion: Ekavihārittheravatthu
@@ -2427,7 +2427,7 @@ Sống thoải mái rừng sâu.
 
 ---
 
-## Day 88 · dhp172 · Heedfulness
+## Day 88 · Dhammapada 172 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp172](https://suttacentral.net/dhp167-178/en/sujato#dhp172:1)
 **Speaker:** The Buddha · occasion: Sammajjanattheravatthu
@@ -2453,7 +2453,7 @@ Như trăng thoát mây che.
 
 ---
 
-## Day 89 · dhp262–263 · True Worth
+## Day 89 · Dhammapada 262–263 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp262–263](https://suttacentral.net/dhp256-272/en/sujato#dhp262:1)
 **Speaker:** The Buddha · occasion: Sambahulabhikkhuvatthu
@@ -2494,7 +2494,7 @@ Người trí ấy diệt sân,
 
 ---
 
-## Day 90 · dhp40 · Wisdom
+## Day 90 · Dhammapada 40 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp40](https://suttacentral.net/dhp33-43/en/sujato#dhp40:1)
 **Speaker:** The Buddha · occasion: Pañcasatabhikkhuvatthu
@@ -2520,7 +2520,7 @@ Giữ chiến thắng không tham
 
 ---
 
-## Day 91 · dhp318 · Fools & Ignorance
+## Day 91 · Dhammapada 318 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp318](https://suttacentral.net/dhp306-319/en/sujato#dhp318:1)
 **Speaker:** The Buddha · occasion: Titthiyasāvakavatthu
@@ -2548,7 +2548,7 @@ Chúng sanh đi ác thú.
 
 # Week 14
 
-## Day 92 · dhp417 · Path to Freedom
+## Day 92 · Dhammapada 417 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp417](https://suttacentral.net/dhp383-423/en/sujato#dhp417:1)
 **Speaker:** The Buddha · occasion: Naṭaputtakattheravatthu
@@ -2574,7 +2574,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 93 · dhp308 · Virtue & Conduct
+## Day 93 · Dhammapada 308 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp308](https://suttacentral.net/dhp306-319/en/sujato#dhp308:1)
 **Speaker:** The Buddha · occasion: Vaggumudātīriyabhikkhuvatthu
@@ -2600,7 +2600,7 @@ Hơn ác giới, buông lung
 
 ---
 
-## Day 94 · dhp232 · Self-mastery
+## Day 94 · Dhammapada 232 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp232](https://suttacentral.net/dhp221-234/en/sujato#dhp232:1)
 **Speaker:** The Buddha
@@ -2626,7 +2626,7 @@ Với lời, nói điều lành.
 
 ---
 
-## Day 95 · dhp44 · Dhamma & Teachers
+## Day 95 · Dhammapada 44 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp44](https://suttacentral.net/dhp44-59/en/sujato#dhp44:1)
 **Speaker:** The Buddha · occasion: Pathavikathāpasutapañcasatabhikkhuvatthu
@@ -2652,7 +2652,7 @@ Như người khéo hái hoa?
 
 ---
 
-## Day 96 · dhp241 · Heedfulness
+## Day 96 · Dhammapada 241 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp241](https://suttacentral.net/dhp235-255/en/sujato#dhp241:1)
 **Speaker:** The Buddha · occasion: Lāḷudāyīvatthu
@@ -2678,7 +2678,7 @@ Phóng dật uế người canh.
 
 ---
 
-## Day 97 · dhp91 · Contentment & Letting go
+## Day 97 · Dhammapada 91 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp91](https://suttacentral.net/dhp90-99/en/sujato#dhp91:1)
 **Speaker:** The Buddha · occasion: Mahākassapattheravatthu
@@ -2704,7 +2704,7 @@ Bỏ sau mọi trú ẩn.
 
 ---
 
-## Day 98 · dhp266 · True Worth
+## Day 98 · Dhammapada 266 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp266](https://suttacentral.net/dhp256-272/en/sujato#dhp266:1)
 **Speaker:** The Buddha · occasion: Aññatarabrāhmaṇavatthu
@@ -2732,7 +2732,7 @@ Khất sĩ không, không đủ.
 
 # Week 15
 
-## Day 99 · dhp275 · Path to Freedom
+## Day 99 · Dhammapada 275 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp275](https://suttacentral.net/dhp273-289/en/sujato#dhp275:1)
 **Speaker:** The Buddha
@@ -2758,7 +2758,7 @@ Với trí, gai chướng diệt.
 
 ---
 
-## Day 100 · dhp185 · Virtue & Conduct
+## Day 100 · Dhammapada 185 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp185](https://suttacentral.net/dhp179-196/en/sujato#dhp185:1)
 **Speaker:** The Buddha
@@ -2790,7 +2790,7 @@ Chính lời chư Phật dạy.
 
 ---
 
-## Day 101 · dhp355 · Craving
+## Day 101 · Dhammapada 355 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp355](https://suttacentral.net/dhp334-359/en/sujato#dhp355:1)
 **Speaker:** The Buddha · occasion: Aputtakaseṭṭhivatthu
@@ -2816,7 +2816,7 @@ Hại mình và hại người.
 
 ---
 
-## Day 102 · dhp120 · Karma
+## Day 102 · Dhammapada 120 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp120](https://suttacentral.net/dhp116-128/en/sujato#dhp120:1)
 **Speaker:** The Buddha
@@ -2842,7 +2842,7 @@ Người hiền thấy là thiện.
 
 ---
 
-## Day 103 · dhp111 · Wisdom
+## Day 103 · Dhammapada 111 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp111](https://suttacentral.net/dhp100-115/en/sujato#dhp111:1)
 **Speaker:** The Buddha · occasion: Khāṇukoṇḍaññattheravatthu
@@ -2868,7 +2868,7 @@ Có tuệ, tu thiền định.
 
 ---
 
-## Day 104 · dhp288 · Impermanence & Death
+## Day 104 · Dhammapada 288 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp288](https://suttacentral.net/dhp273-289/en/sujato#dhp288:1)
 **Speaker:** The Buddha · occasion: Paṭācārāvatthu
@@ -2894,7 +2894,7 @@ Không thân thích che chở.
 
 ---
 
-## Day 105 · dhp322 · Self-mastery
+## Day 105 · Dhammapada 322 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp322](https://suttacentral.net/dhp320-333/en/sujato#dhp322:1)
 **Speaker:** The Buddha
@@ -2922,7 +2922,7 @@ Tự điều mới tối thượng.
 
 # Week 16
 
-## Day 106 · dhp370 · Path to Freedom
+## Day 106 · Dhammapada 370 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp370](https://suttacentral.net/dhp360-382/en/sujato#dhp370:1)
 **Speaker:** The Buddha
@@ -2948,7 +2948,7 @@ Xứng danh vượt “bộc lưu”.
 
 ---
 
-## Day 107 · dhp244 · Virtue & Conduct
+## Day 107 · Dhammapada 244 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp244](https://suttacentral.net/dhp235-255/en/sujato#dhp244:1)
 **Speaker:** The Buddha · occasion: Cūḷasāribhikkhuvatthu
@@ -2974,7 +2974,7 @@ Sống liều lĩnh, nhiễm ô.
 
 ---
 
-## Day 108 · dhp319 · Wisdom
+## Day 108 · Dhammapada 319 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp319](https://suttacentral.net/dhp306-319/en/sujato#dhp319:1)
 **Speaker:** The Buddha
@@ -3000,7 +3000,7 @@ Chúng sanh đi cõi lành.
 
 ---
 
-## Day 109 · dhp38 · Mind
+## Day 109 · Dhammapada 38 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp38](https://suttacentral.net/dhp33-43/en/sujato#dhp38:1)
 **Speaker:** The Buddha · occasion: Cittahatthattheravatthu
@@ -3026,7 +3026,7 @@ Trí tuệ không viên thành.
 
 ---
 
-## Day 110 · dhp181 · Meditation
+## Day 110 · Dhammapada 181 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp181](https://suttacentral.net/dhp179-196/en/sujato#dhp181:1)
 **Speaker:** The Buddha · occasion: Devorohaṇavatthu
@@ -3052,7 +3052,7 @@ Bậc chánh giác, chánh niệm.
 
 ---
 
-## Day 111 · dhp211 · Contentment & Letting go
+## Day 111 · Dhammapada 211 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp211](https://suttacentral.net/dhp209-220/en/sujato#dhp211:1)
 **Speaker:** The Buddha
@@ -3078,7 +3078,7 @@ Không thể có buộc ràng.
 
 ---
 
-## Day 112 · dhp354 · Dhamma & Teachers
+## Day 112 · Dhammapada 354 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp354](https://suttacentral.net/dhp334-359/en/sujato#dhp354:1)
 **Speaker:** The Buddha · occasion: Sakkapañhavatthu
@@ -3106,7 +3106,7 @@ Pháp hỷ, thắng mọi hỷ!
 
 # Week 17
 
-## Day 113 · dhp420 · Path to Freedom
+## Day 113 · Dhammapada 420 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp420](https://suttacentral.net/dhp383-423/en/sujato#dhp420:1)
 **Speaker:** The Buddha
@@ -3132,7 +3132,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 114 · dhp166 · Self-mastery
+## Day 114 · Dhammapada 166 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp166](https://suttacentral.net/dhp157-166/en/sujato#dhp166:1)
 **Speaker:** The Buddha · occasion: Attadatthattheravatthu
@@ -3158,7 +3158,7 @@ Hãy chuyên tâm lợi mình.
 
 ---
 
-## Day 115 · dhp307 · Karma
+## Day 115 · Dhammapada 307 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp307](https://suttacentral.net/dhp306-319/en/sujato#dhp307:1)
 **Speaker:** The Buddha · occasion: Duccaritaphalapīḷitavatthu
@@ -3184,7 +3184,7 @@ Phải sanh cõi Ðịa ngục.
 
 ---
 
-## Day 116 · dhp223 · Loving-kindness
+## Day 116 · Dhammapada 223 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp223](https://suttacentral.net/dhp221-234/en/sujato#dhp223:1)
 **Speaker:** The Buddha · occasion: Uttarāupāsikavatthu
@@ -3210,7 +3210,7 @@ Lấy chơn thắng hư ngụy.
 
 ---
 
-## Day 117 · dhp10 · True Worth
+## Day 117 · Dhammapada 10 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp10](https://suttacentral.net/dhp1-20/en/sujato#dhp10:1)
 **Speaker:** The Buddha
@@ -3236,7 +3236,7 @@ thật xứng áo cà-sa.
 
 ---
 
-## Day 118 · dhp48 · Impermanence & Death
+## Day 118 · Dhammapada 48 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp48](https://suttacentral.net/dhp44-59/en/sujato#dhp48:1)
 **Speaker:** The Buddha · occasion: Patipūjikakumārivatthu
@@ -3262,7 +3262,7 @@ Các dục chưa thỏa mãn,
 
 ---
 
-## Day 119 · dhp75 · Fools & Ignorance
+## Day 119 · Dhammapada 75 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp75](https://suttacentral.net/dhp60-75/en/sujato#dhp75:1)
 **Speaker:** The Buddha · occasion: Vanavāsitissasāmaṇeravatthu
@@ -3296,7 +3296,7 @@ Hãy tu hạnh viễn ly.
 
 # Week 18
 
-## Day 120 · dhp254 · Path to Freedom
+## Day 120 · Dhammapada 254 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp254](https://suttacentral.net/dhp235-255/en/sujato#dhp254:1)
 **Speaker:** The Buddha · occasion: Subhaddaparibbājakavatthu
@@ -3322,7 +3322,7 @@ Như Lai, hý luận trừ.
 
 ---
 
-## Day 121 · dhp257 · Virtue & Conduct
+## Day 121 · Dhammapada 257 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp257](https://suttacentral.net/dhp256-272/en/sujato#dhp257:1)
 **Speaker:** The Buddha
@@ -3348,7 +3348,7 @@ Thật xứng danh Pháp trụ.
 
 ---
 
-## Day 122 · dhp336 · Craving
+## Day 122 · Dhammapada 336 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp336](https://suttacentral.net/dhp334-359/en/sujato#dhp336:1)
 **Speaker:** The Buddha
@@ -3374,7 +3374,7 @@ Như giọt nước lá sen.
 
 ---
 
-## Day 123 · dhp292 · Heedfulness
+## Day 123 · Dhammapada 292 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp292](https://suttacentral.net/dhp290-305/en/sujato#dhp292:1)
 **Speaker:** The Buddha · occasion: Bhaddiyānaṁbhikkhūnaṁvatthu
@@ -3400,7 +3400,7 @@ Lậu hoặc ắt tăng trưởng.
 
 ---
 
-## Day 124 · dhp148 · Impermanence & Death
+## Day 124 · Dhammapada 148 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp148](https://suttacentral.net/dhp146-156/en/sujato#dhp148:1)
 **Speaker:** The Buddha · occasion: Uttarātherīvatthu
@@ -3426,7 +3426,7 @@ Chết chấm dứt mạng sống.
 
 ---
 
-## Day 125 · dhp87–88 · Contentment & Letting go
+## Day 125 · Dhammapada 87–88 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp87–88](https://suttacentral.net/dhp76-89/en/sujato#dhp87:1)
 **Speaker:** The Buddha · occasion: Pañcasataāgantukabhikkhuvatthu
@@ -3467,7 +3467,7 @@ Cấu uế từ nội tâm.
 
 ---
 
-## Day 126 · dhp313 · Effort
+## Day 126 · Dhammapada 313 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp313](https://suttacentral.net/dhp306-319/en/sujato#dhp313:1)
 **Speaker:** The Buddha
@@ -3495,7 +3495,7 @@ Chỉ tăng loạn bụi đời.
 
 # Week 19
 
-## Day 127 · dhp402 · Path to Freedom
+## Day 127 · Dhammapada 402 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp402](https://suttacentral.net/dhp383-423/en/sujato#dhp402:1)
 **Speaker:** The Buddha · occasion: Aññatarabrāhmaṇavatthu
@@ -3521,7 +3521,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 128 · dhp286 · Fools & Ignorance
+## Day 128 · Dhammapada 286 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp286](https://suttacentral.net/dhp273-289/en/sujato#dhp286:1)
 **Speaker:** The Buddha · occasion: Mahādhanavāṇijavatthu
@@ -3547,7 +3547,7 @@ Không tự giác hiểm nguy.
 
 ---
 
-## Day 129 · dhp80 · Self-mastery
+## Day 129 · Dhammapada 80 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp80](https://suttacentral.net/dhp76-89/en/sujato#dhp80:1)
 **Speaker:** The Buddha · occasion: Paṇḍitasāmaṇeravatthu
@@ -3573,7 +3573,7 @@ Bậc trí nhiếp tự thân.
 
 ---
 
-## Day 130 · dhp59 · Wisdom
+## Day 130 · Dhammapada 59 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp59](https://suttacentral.net/dhp44-59/en/sujato#dhp59:1)
 **Speaker:** The Buddha
@@ -3599,7 +3599,7 @@ Sáng ngời với Tuệ Tri.
 
 ---
 
-## Day 131 · dhp315 · Heedfulness
+## Day 131 · Dhammapada 315 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp315](https://suttacentral.net/dhp306-319/en/sujato#dhp315:1)
 **Speaker:** The Buddha · occasion: Sambahulabhikkhuvatthu
@@ -3631,7 +3631,7 @@ Khi rơi vào địa ngục.
 
 ---
 
-## Day 132 · dhp13 · Mind
+## Day 132 · Dhammapada 13 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp13](https://suttacentral.net/dhp1-20/en/sujato#dhp13:1)
 **Speaker:** The Buddha · occasion: Nandattheravatthu
@@ -3657,7 +3657,7 @@ Tham dục liền xâm nhập.
 
 ---
 
-## Day 133 · dhp180 · Dhamma & Teachers
+## Day 133 · Dhammapada 180 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp180](https://suttacentral.net/dhp179-196/en/sujato#dhp180:1)
 **Speaker:** The Buddha
@@ -3685,7 +3685,7 @@ Ai dùng chân theo dõi Bậc không để dấu tích?
 
 # Week 20
 
-## Day 134 · dhp295 · Path to Freedom
+## Day 134 · Dhammapada 295 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp295](https://suttacentral.net/dhp290-305/en/sujato#dhp295:1)
 **Speaker:** The Buddha
@@ -3711,7 +3711,7 @@ Vô ưu, Phạm chí sống.
 
 ---
 
-## Day 135 · dhp193 · True Worth
+## Day 135 · Dhammapada 193 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp193](https://suttacentral.net/dhp179-196/en/sujato#dhp193:1)
 **Speaker:** The Buddha · occasion: Ānandattherapañhavatthu
@@ -3737,7 +3737,7 @@ Gia đình tất an lạc.
 
 ---
 
-## Day 136 · dhp18 · Karma
+## Day 136 · Dhammapada 18 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp18](https://suttacentral.net/dhp1-20/en/sujato#dhp18:1)
 **Speaker:** The Buddha · occasion: Sumanadevīvatthu
@@ -3763,7 +3763,7 @@ Sanh cõi lành, sướng hơn.
 
 ---
 
-## Day 137 · dhp382 · Faith & Refuge
+## Day 137 · Dhammapada 382 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp382](https://suttacentral.net/dhp360-382/en/sujato#dhp382:1)
 **Speaker:** The Buddha · occasion: Sumanasāmaṇeravatthu
@@ -3789,7 +3789,7 @@ Như trăng thoát khỏi mây.
 
 ---
 
-## Day 138 · dhp349 · Craving
+## Day 138 · Dhammapada 349 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp349](https://suttacentral.net/dhp334-359/en/sujato#dhp349:1)
 **Speaker:** The Buddha · occasion: Cūḷadhanuggahapaṇḍitavatthu
@@ -3815,7 +3815,7 @@ Làm giây trói mình chặt.
 
 ---
 
-## Day 139 · dhp224 · Virtue & Conduct
+## Day 139 · Dhammapada 224 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp224](https://suttacentral.net/dhp221-234/en/sujato#dhp224:1)
 **Speaker:** The Buddha · occasion: Mahāmoggallānapañhavatthu
@@ -3841,7 +3841,7 @@ Người đến gần thiên giới.
 
 ---
 
-## Day 140 · dhp368 · Loving-kindness
+## Day 140 · Dhammapada 368 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp368](https://suttacentral.net/dhp360-382/en/sujato#dhp368:1)
 **Speaker:** The Buddha · occasion: Sambahulabhikkhuvatthu
@@ -3869,7 +3869,7 @@ Các hạnh an tịnh lạc.
 
 # Week 21
 
-## Day 141 · dhp398 · Path to Freedom
+## Day 141 · Dhammapada 398 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp398](https://suttacentral.net/dhp383-423/en/sujato#dhp398:1)
 **Speaker:** The Buddha · occasion: Dvebrāhmaṇavatthu
@@ -3895,7 +3895,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 142 · dhp373 · Meditation
+## Day 142 · Dhammapada 373 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp373](https://suttacentral.net/dhp360-382/en/sujato#dhp373:1)
 **Speaker:** The Buddha
@@ -3921,7 +3921,7 @@ Tịnh quán theo chánh pháp.
 
 ---
 
-## Day 143 · dhp219 · Karma
+## Day 143 · Dhammapada 219 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp219](https://suttacentral.net/dhp209-220/en/sujato#dhp219:1)
 **Speaker:** The Buddha · occasion: Nandiyavatthu
@@ -3947,7 +3947,7 @@ Hân hoan đón chào mừng.
 
 ---
 
-## Day 144 · dhp2 · Mind
+## Day 144 · Dhammapada 2 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp2](https://suttacentral.net/dhp1-20/en/sujato#dhp2:1)
 **Speaker:** The Buddha · occasion: Maṭṭhakuṇḍalīvatthu
@@ -3979,7 +3979,7 @@ Như bóng, không rời hình.
 
 ---
 
-## Day 145 · dhp303 · True Worth
+## Day 145 · Dhammapada 303 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp303](https://suttacentral.net/dhp290-305/en/sujato#dhp303:1)
 **Speaker:** The Buddha · occasion: Cittagahapativatthu
@@ -4005,7 +4005,7 @@ Chỗ ấy được cung kính.
 
 ---
 
-## Day 146 · dhp259 · Dhamma & Teachers
+## Day 146 · Dhammapada 259 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp259](https://suttacentral.net/dhp256-272/en/sujato#dhp259:1)
 **Speaker:** The Buddha · occasion: Ekudānakhīṇāsavavatthu
@@ -4037,7 +4037,7 @@ Mới xứng danh trì pháp.
 
 ---
 
-## Day 147 · dhp404 · Contentment & Letting go
+## Day 147 · Dhammapada 404 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp404](https://suttacentral.net/dhp383-423/en/sujato#dhp404:1)
 **Speaker:** The Buddha · occasion: Pabbhāravāsitissattheravatthu
@@ -4065,7 +4065,7 @@ Ta gọi Bà-la-môn.
 
 # Week 22
 
-## Day 148 · dhp255 · Path to Freedom
+## Day 148 · Dhammapada 255 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp255](https://suttacentral.net/dhp235-255/en/sujato#dhp255:1)
 **Speaker:** The Buddha
@@ -4091,7 +4091,7 @@ Chư Phật không dao động.
 
 ---
 
-## Day 149 · dhp190–191 · Faith & Refuge
+## Day 149 · Dhammapada 190–191 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp190–191](https://suttacentral.net/dhp179-196/en/sujato#dhp190:1)
 **Speaker:** The Buddha
@@ -4132,7 +4132,7 @@ Thấy đường Thánh tám ngành,
 
 ---
 
-## Day 150 · dhp149 · Impermanence & Death
+## Day 150 · Dhammapada 149 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp149](https://suttacentral.net/dhp146-156/en/sujato#dhp149:1)
 **Speaker:** The Buddha · occasion: Sambahulaadhimānikabhikkhuvatthu
@@ -4158,7 +4158,7 @@ Thấy chúng còn vui gì?
 
 ---
 
-## Day 151 · dhp143 · Virtue & Conduct
+## Day 151 · Dhammapada 143 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp143](https://suttacentral.net/dhp129-145/en/sujato#dhp143:1)
 **Speaker:** The Buddha · occasion: Pilotikatissattheravatthu
@@ -4184,7 +4184,7 @@ Như ngựa hiền tránh roi.
 
 ---
 
-## Day 152 · dhp216 · Craving
+## Day 152 · Dhammapada 216 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp216](https://suttacentral.net/dhp209-220/en/sujato#dhp216:1)
 **Speaker:** The Buddha · occasion: Aññatarabrāhmaṇavatthu
@@ -4210,7 +4210,7 @@ Không sầu, đâu sợ hãi?
 
 ---
 
-## Day 153 · dhp144 · Effort
+## Day 153 · Dhammapada 144 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp144](https://suttacentral.net/dhp129-145/en/sujato#dhp144:1)
 **Speaker:** The Buddha
@@ -4242,7 +4242,7 @@ Minh hạnh đủ, chánh niệm,
 
 ---
 
-## Day 154 · dhp372 · Meditation
+## Day 154 · Dhammapada 372 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp372](https://suttacentral.net/dhp360-382/en/sujato#dhp372:1)
 **Speaker:** The Buddha
@@ -4270,7 +4270,7 @@ Nhất định gần Niết-bàn.
 
 # Week 23
 
-## Day 155 · dhp422 · Path to Freedom
+## Day 155 · Dhammapada 422 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp422](https://suttacentral.net/dhp383-423/en/sujato#dhp422:1)
 **Speaker:** The Buddha · occasion: Aṅgulimālattheravatthu
@@ -4296,7 +4296,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 156 · dhp317 · Fools & Ignorance
+## Day 156 · Dhammapada 317 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp317](https://suttacentral.net/dhp306-319/en/sujato#dhp317:1)
 **Speaker:** The Buddha
@@ -4322,7 +4322,7 @@ Chúng sanh đi ác thú.
 
 ---
 
-## Day 157 · dhp389 · Loving-kindness
+## Day 157 · Dhammapada 389 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp389](https://suttacentral.net/dhp383-423/en/sujato#dhp389:1)
 **Speaker:** The Buddha · occasion: Sāriputtattheravatthu
@@ -4348,7 +4348,7 @@ Xấu thay đập Phạm chí
 
 ---
 
-## Day 158 · dhp256 · Wisdom
+## Day 158 · Dhammapada 256 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp256](https://suttacentral.net/dhp256-272/en/sujato#dhp256:1)
 **Speaker:** The Buddha · occasion: Vinicchayamahāmattavatthu
@@ -4374,7 +4374,7 @@ Cả hai chánh và tà!
 
 ---
 
-## Day 159 · dhp29 · Heedfulness
+## Day 159 · Dhammapada 29 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp29](https://suttacentral.net/dhp21-32/en/sujato#dhp29:1)
 **Speaker:** The Buddha · occasion: Pamattāpamattadvesahāyakabhikkhuvatthu
@@ -4400,7 +4400,7 @@ Bỏ sau con ngựa hèn.
 
 ---
 
-## Day 160 · dhp323 · Self-mastery
+## Day 160 · Dhammapada 323 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp323](https://suttacentral.net/dhp320-333/en/sujato#dhp323:1)
 **Speaker:** The Buddha · occasion: Hatthācariyapubbakabhikkhuvatthu
@@ -4426,7 +4426,7 @@ Chỉ có người tự điều,
 
 ---
 
-## Day 161 · dhp52 · Speech
+## Day 161 · Dhammapada 52 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp52](https://suttacentral.net/dhp44-59/en/sujato#dhp52:1)
 **Speaker:** The Buddha
@@ -4454,7 +4454,7 @@ Có làm, có kết quả.
 
 # Week 24
 
-## Day 162 · dhp385 · Path to Freedom
+## Day 162 · Dhammapada 385 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp385](https://suttacentral.net/dhp383-423/en/sujato#dhp385:1)
 **Speaker:** The Buddha · occasion: Māravatthu
@@ -4480,7 +4480,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 163 · dhp37 · Mind
+## Day 163 · Dhammapada 37 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp37](https://suttacentral.net/dhp33-43/en/sujato#dhp37:1)
 **Speaker:** The Buddha · occasion: Saṅgharakkhitabhāgineyyattheravatthu
@@ -4506,7 +4506,7 @@ Thoát khỏi Ma trói buộc.
 
 ---
 
-## Day 164 · dhp390 · Contentment & Letting go
+## Day 164 · Dhammapada 390 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp390](https://suttacentral.net/dhp383-423/en/sujato#dhp390:1)
 **Speaker:** The Buddha
@@ -4532,7 +4532,7 @@ Chỉ khi ấy khổ diệt,
 
 ---
 
-## Day 165 · dhp306 · Karma
+## Day 165 · Dhammapada 306 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp306](https://suttacentral.net/dhp306-319/en/sujato#dhp306:1)
 **Speaker:** The Buddha · occasion: Sundarīparibbājikāvatthu
@@ -4558,7 +4558,7 @@ Làm người, nghiệp hạ liệt.
 
 ---
 
-## Day 166 · dhp214 · Craving
+## Day 166 · Dhammapada 214 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp214](https://suttacentral.net/dhp209-220/en/sujato#dhp214:1)
 **Speaker:** The Buddha · occasion: Licchavīvatthu
@@ -4584,7 +4584,7 @@ Không sầu, đâu sợ hãi?
 
 ---
 
-## Day 167 · dhp158 · Self-mastery
+## Day 167 · Dhammapada 158 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp158](https://suttacentral.net/dhp157-166/en/sujato#dhp158:1)
 **Speaker:** The Buddha · occasion: Upanandasakyaputtattheravatthu
@@ -4610,7 +4610,7 @@ Người trí khỏi bị nhiễm.
 
 ---
 
-## Day 168 · dhp374 · Meditation
+## Day 168 · Dhammapada 374 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp374](https://suttacentral.net/dhp360-382/en/sujato#dhp374:1)
 **Speaker:** The Buddha
@@ -4638,7 +4638,7 @@ Chỉ bậc bất tử biết.
 
 # Week 25
 
-## Day 169 · dhp383 · Path to Freedom
+## Day 169 · Dhammapada 383 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp383](https://suttacentral.net/dhp383-423/en/sujato#dhp383:1)
 **Speaker:** The Buddha · occasion: Pasādabahulabrāhmaṇavatthu
@@ -4664,7 +4664,7 @@ Ngươi là bậc vô vi.
 
 ---
 
-## Day 170 · dhp155 · Heedfulness
+## Day 170 · Dhammapada 155 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp155](https://suttacentral.net/dhp146-156/en/sujato#dhp155:1)
 **Speaker:** The Buddha · occasion: Mahādhanaseṭṭhiputtavatthu
@@ -4690,7 +4690,7 @@ Như cò già bên ao,
 
 ---
 
-## Day 171 · dhp136 · Fools & Ignorance
+## Day 171 · Dhammapada 136 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp136](https://suttacentral.net/dhp129-145/en/sujato#dhp136:1)
 **Speaker:** The Buddha · occasion: Ajagarapetavatthu
@@ -4716,7 +4716,7 @@ Bị nung nấu, như lửa.
 
 ---
 
-## Day 172 · dhp197 · Loving-kindness
+## Day 172 · Dhammapada 197 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp197](https://suttacentral.net/dhp197-208/en/sujato#dhp197:1)
 **Speaker:** The Buddha · occasion: Ñātikalahavūpasamanavatthu
@@ -4742,7 +4742,7 @@ Ta sống, không hận thù!
 
 ---
 
-## Day 173 · dhp147 · Impermanence & Death
+## Day 173 · Dhammapada 147 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp147](https://suttacentral.net/dhp146-156/en/sujato#dhp147:1)
 **Speaker:** The Buddha · occasion: Sirimāvatthu
@@ -4768,7 +4768,7 @@ Thật không gì trường cửu.
 
 ---
 
-## Day 174 · dhp310 · Virtue & Conduct
+## Day 174 · Dhammapada 310 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp310](https://suttacentral.net/dhp306-319/en/sujato#dhp310:1)
 **Speaker:** The Buddha
@@ -4794,7 +4794,7 @@ Vậy chớ theo vợ người.
 
 ---
 
-## Day 175 · dhp236 · Effort
+## Day 175 · Dhammapada 236 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp236](https://suttacentral.net/dhp235-255/en/sujato#dhp236:1)
 **Speaker:** The Buddha
@@ -4822,7 +4822,7 @@ Trừ cấu uế, thanh tịnh,
 
 # Week 26
 
-## Day 176 · dhp423 · Path to Freedom
+## Day 176 · Dhammapada 423 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp423](https://suttacentral.net/dhp383-423/en/sujato#dhp423:1)
 **Speaker:** The Buddha · occasion: Devahitabrāhmaṇavatthu
@@ -4857,7 +4857,7 @@ Hết kinh Pháp Cú
 
 ---
 
-## Day 177 · dhp396 · True Worth
+## Day 177 · Dhammapada 396 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp396](https://suttacentral.net/dhp383-423/en/sujato#dhp396:1)
 **Speaker:** The Buddha · occasion: Ekabrāhmaṇavatthu
@@ -4889,7 +4889,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 178 · dhp377 · Purity
+## Day 178 · Dhammapada 377 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp377](https://suttacentral.net/dhp360-382/en/sujato#dhp377:1)
 **Speaker:** The Buddha · occasion: Pañcasatabhikkhuvatthu
@@ -4915,7 +4915,7 @@ Hãy giải thoát tham sân.
 
 ---
 
-## Day 179 · dhp403 · Wisdom
+## Day 179 · Dhammapada 403 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp403](https://suttacentral.net/dhp383-423/en/sujato#dhp403:1)
 **Speaker:** The Buddha · occasion: Khemābhikkhunīvatthu
@@ -4941,7 +4941,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 180 · dhp298 · Faith & Refuge
+## Day 180 · Dhammapada 298 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp298](https://suttacentral.net/dhp290-305/en/sujato#dhp298:1)
 **Speaker:** The Buddha
@@ -4967,7 +4967,7 @@ Thường tưởng niệm Tăng già.
 
 ---
 
-## Day 181 · dhp45 · Dhamma & Teachers
+## Day 181 · Dhammapada 45 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp45](https://suttacentral.net/dhp44-59/en/sujato#dhp45:1)
 **Speaker:** The Buddha
@@ -4993,7 +4993,7 @@ Như người khéo hái hoa.
 
 ---
 
-## Day 182 · dhp76 · Friends & Company
+## Day 182 · Dhammapada 76 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp76](https://suttacentral.net/dhp76-89/en/sujato#dhp76:1)
 **Speaker:** The Buddha · occasion: Rādhattheravatthu
@@ -5027,7 +5027,7 @@ Chỉ tốt hơn, không xấu.
 
 # Week 27
 
-## Day 183 · dhp350 · Meditation
+## Day 183 · Dhammapada 350 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp350](https://suttacentral.net/dhp334-359/en/sujato#dhp350:1)
 **Speaker:** The Buddha
@@ -5053,7 +5053,7 @@ Cắt đứt Ma trói buộc.
 
 ---
 
-## Day 184 · dhp133 · Speech
+## Day 184 · Dhammapada 133 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp133](https://suttacentral.net/dhp129-145/en/sujato#dhp133:1)
 **Speaker:** The Buddha · occasion: Koṇḍadhānattheravatthu
@@ -5079,7 +5079,7 @@ Khổ thay lời phẫn nộ,
 
 ---
 
-## Day 185 · dhp30 · Heedfulness
+## Day 185 · Dhammapada 30 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp30](https://suttacentral.net/dhp21-32/en/sujato#dhp30:1)
 **Speaker:** The Buddha · occasion: Maghavatthu
@@ -5105,7 +5105,7 @@ Phóng dật, thường bị trách.
 
 ---
 
-## Day 186 · dhp202 · Craving
+## Day 186 · Dhammapada 202 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp202](https://suttacentral.net/dhp197-208/en/sujato#dhp202:1)
 **Speaker:** The Buddha · occasion: Aññatarakuladārikāvatthu
@@ -5131,7 +5131,7 @@ Lạc nào bằng tịnh lạc.
 
 ---
 
-## Day 187 · dhp65 · Wisdom
+## Day 187 · Dhammapada 65 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp65](https://suttacentral.net/dhp60-75/en/sujato#dhp65:1)
 **Speaker:** The Buddha · occasion: Tiṁsapāveyyakabhikkhuvatthu
@@ -5157,7 +5157,7 @@ Như lưỡi với vị canh.
 
 ---
 
-## Day 188 · dhp179 · Dhamma & Teachers
+## Day 188 · Dhammapada 179 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp179](https://suttacentral.net/dhp179-196/en/sujato#dhp179:1)
 **Speaker:** The Buddha · occasion: Māradhītaravatthu
@@ -5183,7 +5183,7 @@ Ai dùng chân theo dõi Bậc không để dấu tích?
 
 ---
 
-## Day 189 · dhp399 · Anger & Forbearance
+## Day 189 · Dhammapada 399 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp399](https://suttacentral.net/dhp383-423/en/sujato#dhp399:1)
 **Speaker:** The Buddha · occasion: Akkosakabhāradvājavatthu
@@ -5211,7 +5211,7 @@ Ta gọi Bà-la-môn.
 
 # Week 28
 
-## Day 190 · dhp316 · Fools & Ignorance
+## Day 190 · Dhammapada 316 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp316](https://suttacentral.net/dhp306-319/en/sujato#dhp316:1)
 **Speaker:** The Buddha · occasion: Nigaṇṭhavatthu
@@ -5237,7 +5237,7 @@ Chúng sanh đi ác thú.
 
 ---
 
-## Day 191 · dhp405 · Loving-kindness
+## Day 191 · Dhammapada 405 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp405](https://suttacentral.net/dhp383-423/en/sujato#dhp405:1)
 **Speaker:** The Buddha · occasion: Aññatarabhikkhuvatthu
@@ -5263,7 +5263,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 192 · dhp274 · Path to Freedom
+## Day 192 · Dhammapada 274 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp274](https://suttacentral.net/dhp273-289/en/sujato#dhp274:1)
 **Speaker:** The Buddha
@@ -5289,7 +5289,7 @@ Ma quân sẽ mê loạn.
 
 ---
 
-## Day 193 · dhp121 · Karma
+## Day 193 · Dhammapada 121 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp121](https://suttacentral.net/dhp116-128/en/sujato#dhp121:1)
 **Speaker:** The Buddha · occasion: Asaññataparikkhāravatthu
@@ -5321,7 +5321,7 @@ Do chất chứa dần dần.
 
 ---
 
-## Day 194 · dhp95 · True Worth
+## Day 194 · Dhammapada 95 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp95](https://suttacentral.net/dhp90-99/en/sujato#dhp95:1)
 **Speaker:** The Buddha · occasion: Sāriputtattheravatthu
@@ -5347,7 +5347,7 @@ Không luân hồi, vị ấy.
 
 ---
 
-## Day 195 · dhp277 · Impermanence & Death
+## Day 195 · Dhammapada 277 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp277](https://suttacentral.net/dhp273-289/en/sujato#dhp277:1)
 **Speaker:** The Buddha · occasion: Aniccalakkhaṇavatthu
@@ -5373,7 +5373,7 @@ Chính con đường thanh tịnh.
 
 ---
 
-## Day 196 · dhp209 · Contentment & Letting go
+## Day 196 · Dhammapada 209 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp209](https://suttacentral.net/dhp209-220/en/sujato#dhp209:1)
 **Speaker:** The Buddha · occasion: Tayojanapabbajitavatthu
@@ -5401,7 +5401,7 @@ Ganh tị bậc tự chuyên.
 
 # Week 29
 
-## Day 197 · dhp238 · Effort
+## Day 197 · Dhammapada 238 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp238](https://suttacentral.net/dhp235-255/en/sujato#dhp238:1)
 **Speaker:** The Buddha
@@ -5427,7 +5427,7 @@ Chẳng trở lại sanh già.
 
 ---
 
-## Day 198 · dhp35 · Mind
+## Day 198 · Dhammapada 35 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp35](https://suttacentral.net/dhp33-43/en/sujato#dhp35:1)
 **Speaker:** The Buddha · occasion: Aññatarabhikkhuvatthu
@@ -5453,7 +5453,7 @@ Tâm điều, an lạc đến.
 
 ---
 
-## Day 199 · dhp234 · Self-mastery
+## Day 199 · Dhammapada 234 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp234](https://suttacentral.net/dhp221-234/en/sujato#dhp234:1)
 **Speaker:** The Buddha
@@ -5479,7 +5479,7 @@ Ba nghiệp khéo bảo vệ.
 
 ---
 
-## Day 200 · dhp248 · Virtue & Conduct
+## Day 200 · Dhammapada 248 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp248](https://suttacentral.net/dhp235-255/en/sujato#dhp248:1)
 **Speaker:** The Buddha
@@ -5505,7 +5505,7 @@ Làm người đau khổ dài.
 
 ---
 
-## Day 201 · dhp165 · Purity
+## Day 201 · Dhammapada 165 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp165](https://suttacentral.net/dhp157-166/en/sujato#dhp165:1)
 **Speaker:** The Buddha · occasion: Cūḷakālaupāsakavatthu
@@ -5537,7 +5537,7 @@ Không ai thanh tịnh ai!
 
 ---
 
-## Day 202 · dhp189 · Faith & Refuge
+## Day 202 · Dhammapada 189 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp189](https://suttacentral.net/dhp179-196/en/sujato#dhp189:1)
 **Speaker:** The Buddha
@@ -5563,7 +5563,7 @@ Không thoát mọi khổ đau?
 
 ---
 
-## Day 203 · dhp333 · Happiness & Peace
+## Day 203 · Dhammapada 333 · Happiness & Peace
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp333](https://suttacentral.net/dhp320-333/en/sujato#dhp333:1)
 **Speaker:** The Buddha
@@ -5591,7 +5591,7 @@ Vui thay, ác không làm.
 
 # Week 30
 
-## Day 204 · dhp82 · Wisdom
+## Day 204 · Dhammapada 82 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp82](https://suttacentral.net/dhp76-89/en/sujato#dhp82:1)
 **Speaker:** The Buddha · occasion: Kāṇamātāvatthu
@@ -5617,7 +5617,7 @@ Người trí hưởng tịnh lạc.
 
 ---
 
-## Day 205 · dhp162 · Virtue & Conduct
+## Day 205 · Dhammapada 162 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp162](https://suttacentral.net/dhp157-166/en/sujato#dhp162:1)
 **Speaker:** The Buddha · occasion: Devadattavatthu
@@ -5643,7 +5643,7 @@ Như kẻ thù mong ước.
 
 ---
 
-## Day 206 · dhp5 · Loving-kindness
+## Day 206 · Dhammapada 5 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp5](https://suttacentral.net/dhp1-20/en/sujato#dhp5:1)
 **Speaker:** The Buddha · occasion: Kāḷayakkhinīvatthu
@@ -5669,7 +5669,7 @@ Là định luật ngàn thu.
 
 ---
 
-## Day 207 · dhp39 · Mind
+## Day 207 · Dhammapada 39 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp39](https://suttacentral.net/dhp33-43/en/sujato#dhp39:1)
 **Speaker:** The Buddha
@@ -5695,7 +5695,7 @@ Kẻ tỉnh không sợ hãi.
 
 ---
 
-## Day 208 · dhp24 · Effort
+## Day 208 · Dhammapada 24 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp24](https://suttacentral.net/dhp21-32/en/sujato#dhp24:1)
 **Speaker:** The Buddha · occasion: Kumbaghosakaseṭṭhivatthu
@@ -5721,7 +5721,7 @@ Ai sống không phóng dật, Tiếng lành ngày tăng trưởng.
 
 ---
 
-## Day 209 · dhp289 · Path to Freedom
+## Day 209 · Dhammapada 289 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp289](https://suttacentral.net/dhp273-289/en/sujato#dhp289:1)
 **Speaker:** The Buddha
@@ -5747,7 +5747,7 @@ Con đường đến Niết bàn.
 
 ---
 
-## Day 210 · dhp233 · Self-mastery
+## Day 210 · Dhammapada 233 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp233](https://suttacentral.net/dhp221-234/en/sujato#dhp233:1)
 **Speaker:** The Buddha
@@ -5775,7 +5775,7 @@ Với ý, nghĩ hạnh lành.
 
 # Week 31
 
-## Day 211 · dhp168 · Heedfulness
+## Day 211 · Dhammapada 168 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp168](https://suttacentral.net/dhp167-178/en/sujato#dhp168:1)
 **Speaker:** The Buddha · occasion: Suddhodanavatthu
@@ -5801,7 +5801,7 @@ Cả đời này, đời sau.
 
 ---
 
-## Day 212 · dhp208 · Friends & Company
+## Day 212 · Dhammapada 208 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp208](https://suttacentral.net/dhp197-208/en/sujato#dhp208:1)
 **Speaker:** The Buddha
@@ -5830,7 +5830,7 @@ Như trăng theo đường sao.
 
 ---
 
-## Day 213 · dhp184 · Anger & Forbearance
+## Day 213 · Dhammapada 184 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp184](https://suttacentral.net/dhp179-196/en/sujato#dhp184:1)
 **Speaker:** The Buddha
@@ -5856,7 +5856,7 @@ Sa môn không hại người.
 
 ---
 
-## Day 214 · dhp261 · True Worth
+## Day 214 · Dhammapada 261 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp261](https://suttacentral.net/dhp256-272/en/sujato#dhp261:1)
 **Speaker:** The Buddha
@@ -5882,7 +5882,7 @@ Mới xứng danh “Trưởng Lão”.
 
 ---
 
-## Day 215 · dhp73 · Fools & Ignorance
+## Day 215 · Dhammapada 73 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp73](https://suttacentral.net/dhp60-75/en/sujato#dhp73:1)
 **Speaker:** The Buddha · occasion: Cittagahapativatthu
@@ -5908,7 +5908,7 @@ Muốn mọi người lễ kính.
 
 ---
 
-## Day 216 · dhp290 · Contentment & Letting go
+## Day 216 · Dhammapada 290 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp290](https://suttacentral.net/dhp290-305/en/sujato#dhp290:1)
 **Speaker:** The Buddha · occasion: Attanopubbakammavatthu
@@ -5934,7 +5934,7 @@ Thấy được lạc lớn hơn.
 
 ---
 
-## Day 217 · dhp182 · Dhamma & Teachers
+## Day 217 · Dhammapada 182 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp182](https://suttacentral.net/dhp179-196/en/sujato#dhp182:1)
 **Speaker:** The Buddha · occasion: Erakapattanāgarājavatthu
@@ -5962,7 +5962,7 @@ Khó thay, Phật ra đời!
 
 # Week 32
 
-## Day 218 · dhp243 · Purity
+## Day 218 · Dhammapada 243 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp243](https://suttacentral.net/dhp235-255/en/sujato#dhp243:1)
 **Speaker:** The Buddha
@@ -5988,7 +5988,7 @@ Thành bậc không uế nhiễm.
 
 ---
 
-## Day 219 · dhp192 · Faith & Refuge
+## Day 219 · Dhammapada 192 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp192](https://suttacentral.net/dhp179-196/en/sujato#dhp192:1)
 **Speaker:** The Buddha
@@ -6014,7 +6014,7 @@ Mới thoát mọi khổ đau.
 
 ---
 
-## Day 220 · dhp41 · Impermanence & Death
+## Day 220 · Dhammapada 41 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp41](https://suttacentral.net/dhp33-43/en/sujato#dhp41:1)
 **Speaker:** The Buddha · occasion: Pūtigattatissattheravatthu
@@ -6040,7 +6040,7 @@ Như khúc cây vô dụng.
 
 ---
 
-## Day 221 · dhp395 · Meditation
+## Day 221 · Dhammapada 395 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp395](https://suttacentral.net/dhp383-423/en/sujato#dhp395:1)
 **Speaker:** The Buddha · occasion: Kisāgotamīvatthu
@@ -6066,7 +6066,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 222 · dhp161 · Karma
+## Day 222 · Dhammapada 161 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp161](https://suttacentral.net/dhp157-166/en/sujato#dhp161:1)
 **Speaker:** The Buddha · occasion: Mahākālaupāsakavatthu
@@ -6092,7 +6092,7 @@ Như kim cương, ngọc báu.
 
 ---
 
-## Day 223 · dhp340 · Craving
+## Day 223 · Dhammapada 340 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp340](https://suttacentral.net/dhp334-359/en/sujato#dhp340:1)
 **Speaker:** The Buddha
@@ -6118,7 +6118,7 @@ Với tuệ, hãy đoạn gốc.
 
 ---
 
-## Day 224 · dhp408 · Speech
+## Day 224 · Dhammapada 408 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp408](https://suttacentral.net/dhp383-423/en/sujato#dhp408:1)
 **Speaker:** The Buddha · occasion: Pilindavacchattheravatthu
@@ -6146,7 +6146,7 @@ Ta gọi Bà-la-môn.
 
 # Week 33
 
-## Day 225 · dhp112 · Effort
+## Day 225 · Dhammapada 112 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp112](https://suttacentral.net/dhp100-115/en/sujato#dhp112:1)
 **Speaker:** The Buddha · occasion: Sabbadāsattheravatthu
@@ -6172,7 +6172,7 @@ Tinh tấn tận sức mình.
 
 ---
 
-## Day 226 · dhp142 · True Worth
+## Day 226 · Dhammapada 142 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp142](https://suttacentral.net/dhp129-145/en/sujato#dhp142:1)
 **Speaker:** The Buddha · occasion: Santatimahāmattavatthu
@@ -6198,7 +6198,7 @@ Vị ấy là phạm chí, Hay sa môn, khất sĩ.
 
 ---
 
-## Day 227 · dhp130 · Loving-kindness
+## Day 227 · Dhammapada 130 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp130](https://suttacentral.net/dhp129-145/en/sujato#dhp130:1)
 **Speaker:** The Buddha · occasion: Chabbaggiyavatthu
@@ -6224,7 +6224,7 @@ Không giết, không bảo giết.
 
 ---
 
-## Day 228 · dhp205 · Happiness & Peace
+## Day 228 · Dhammapada 205 · Happiness & Peace
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp205](https://suttacentral.net/dhp197-208/en/sujato#dhp205:1)
 **Speaker:** The Buddha · occasion: Tissattheravatthu
@@ -6250,7 +6250,7 @@ Nếm được vị pháp hỷ.
 
 ---
 
-## Day 229 · dhp23 · Meditation
+## Day 229 · Dhammapada 23 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp23](https://suttacentral.net/dhp21-32/en/sujato#dhp23:1)
 **Speaker:** The Buddha
@@ -6276,7 +6276,7 @@ Bậc trí hưởng Niết-bàn,
 
 ---
 
-## Day 230 · dhp294 · Path to Freedom
+## Day 230 · Dhammapada 294 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp294](https://suttacentral.net/dhp290-305/en/sujato#dhp294:1)
 **Speaker:** The Buddha · occasion: Lakuṇḍakabhaddiyavatthu
@@ -6302,7 +6302,7 @@ Vô ưu, Phạm chí sống.
 
 ---
 
-## Day 231 · dhp36 · Mind
+## Day 231 · Dhammapada 36 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp36](https://suttacentral.net/dhp33-43/en/sujato#dhp36:1)
 **Speaker:** The Buddha · occasion: Aññataraukkaṇṭhitabhikkhuvatthu
@@ -6330,7 +6330,7 @@ Tâm hộ, an lạc đến.
 
 # Week 34
 
-## Day 232 · dhp228 · Speech
+## Day 232 · Dhammapada 228 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp228](https://suttacentral.net/dhp221-234/en/sujato#dhp228:1)
 **Speaker:** The Buddha
@@ -6356,7 +6356,7 @@ Người trọn vẹn được khen.
 
 ---
 
-## Day 233 · dhp3 · Anger & Forbearance
+## Day 233 · Dhammapada 3 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp3](https://suttacentral.net/dhp1-20/en/sujato#dhp3:1)
 **Speaker:** The Buddha · occasion: Tissattheravatthu
@@ -6382,7 +6382,7 @@ Hận thù không thể nguôi.
 
 ---
 
-## Day 234 · dhp231 · Self-mastery
+## Day 234 · Dhammapada 231 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp231](https://suttacentral.net/dhp221-234/en/sujato#dhp231:1)
 **Speaker:** The Buddha · occasion: Chabbaggiyavatthu
@@ -6408,7 +6408,7 @@ Với thân làm hạnh lành.
 
 ---
 
-## Day 235 · dhp335 · Craving
+## Day 235 · Dhammapada 335 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp335](https://suttacentral.net/dhp334-359/en/sujato#dhp335:1)
 **Speaker:** The Buddha
@@ -6434,7 +6434,7 @@ Như cỏ bi gặp mưa.
 
 ---
 
-## Day 236 · dhp239 · Purity
+## Day 236 · Dhammapada 239 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp239](https://suttacentral.net/dhp235-255/en/sujato#dhp239:1)
 **Speaker:** The Buddha · occasion: Aññatarabrāhmaṇavatthu
@@ -6460,7 +6460,7 @@ Trừ cấu uế nơi mình.
 
 ---
 
-## Day 237 · dhp365 · Contentment & Letting go
+## Day 237 · Dhammapada 365 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp365](https://suttacentral.net/dhp360-382/en/sujato#dhp365:1)
 **Speaker:** The Buddha · occasion: Vipakkhasevakabhikkhuvatthu
@@ -6486,7 +6486,7 @@ Không sao chứng Thiền định.
 
 ---
 
-## Day 238 · dhp55 · Virtue & Conduct
+## Day 238 · Dhammapada 55 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp55](https://suttacentral.net/dhp44-59/en/sujato#dhp55:1)
 **Speaker:** The Buddha
@@ -6514,7 +6514,7 @@ Giới hương là vô thượng.
 
 # Week 35
 
-## Day 239 · dhp146 · Impermanence & Death
+## Day 239 · Dhammapada 146 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp146](https://suttacentral.net/dhp146-156/en/sujato#dhp146:1)
 **Speaker:** The Buddha · occasion: Visākhāyasahāyikānaṁvatthu
@@ -6540,7 +6540,7 @@ Sao không tìm ngọn đèn?
 
 ---
 
-## Day 240 · dhp58 · Wisdom
+## Day 240 · Dhammapada 58 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp58](https://suttacentral.net/dhp44-59/en/sujato#dhp58:1)
 **Speaker:** The Buddha · occasion: Garahadinnavatthu
@@ -6566,7 +6566,7 @@ Thơm sạch, đẹp ý người.
 
 ---
 
-## Day 241 · dhp106 · Faith & Refuge
+## Day 241 · Dhammapada 106 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp106](https://suttacentral.net/dhp100-115/en/sujato#dhp106:1)
 **Speaker:** The Buddha · occasion: Sāriputtattherassa mātulabrāhmaṇavatthu
@@ -6598,7 +6598,7 @@ Hơn trăm năm tế tự.
 
 ---
 
-## Day 242 · dhp115 · Dhamma & Teachers
+## Day 242 · Dhammapada 115 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp115](https://suttacentral.net/dhp100-115/en/sujato#dhp115:1)
 **Speaker:** The Buddha · occasion: Bahuputtikattherīvatthu
@@ -6624,7 +6624,7 @@ Thấy được Pháp Tối thượng.
 
 ---
 
-## Day 243 · dhp63 · Fools & Ignorance
+## Day 243 · Dhammapada 63 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp63](https://suttacentral.net/dhp60-75/en/sujato#dhp63:1)
 **Speaker:** The Buddha · occasion: Gaṇṭhibhedakacoravatthu
@@ -6650,7 +6650,7 @@ Thật xứng gọi chí ngu.
 
 ---
 
-## Day 244 · dhp156 · Heedfulness
+## Day 244 · Dhammapada 156 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp156](https://suttacentral.net/dhp146-156/en/sujato#dhp156:1)
 **Speaker:** The Buddha
@@ -6676,7 +6676,7 @@ Thở than những ngày qua.
 
 ---
 
-## Day 245 · dhp330 · Friends & Company
+## Day 245 · Dhammapada 330 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp330](https://suttacentral.net/dhp320-333/en/sujato#dhp330:1)
 **Speaker:** The Buddha
@@ -6704,7 +6704,7 @@ Sống vô tư vô lự, Như voi sống rừng voi.
 
 # Week 36
 
-## Day 246 · dhp119 · Karma
+## Day 246 · Dhammapada 119 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp119](https://suttacentral.net/dhp116-128/en/sujato#dhp119:1)
 **Speaker:** The Buddha · occasion: Anāthapiṇḍikaseṭṭhivatthu
@@ -6730,7 +6730,7 @@ Người ác mới thấy ác.
 
 ---
 
-## Day 247 · dhp141 · True Worth
+## Day 247 · Dhammapada 141 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp141](https://suttacentral.net/dhp129-145/en/sujato#dhp141:1)
 **Speaker:** The Buddha · occasion: Bahubhaṇḍikabhikkhuvatthu
@@ -6756,7 +6756,7 @@ Làm con người được sạch, Nếu không trừ nghi hoặc.
 
 ---
 
-## Day 248 · dhp116 · Virtue & Conduct
+## Day 248 · Dhammapada 116 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp116](https://suttacentral.net/dhp116-128/en/sujato#dhp116:1)
 **Speaker:** The Buddha · occasion: Cūḷekasāṭakabrāhmaṇavatthu
@@ -6782,7 +6782,7 @@ Ai chậm làm việc lành,
 
 ---
 
-## Day 249 · dhp371 · Meditation
+## Day 249 · Dhammapada 371 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp371](https://suttacentral.net/dhp360-382/en/sujato#dhp371:1)
 **Speaker:** The Buddha
@@ -6808,7 +6808,7 @@ Bị đốt, chớ than khổ!
 
 ---
 
-## Day 250 · dhp253 · Purity
+## Day 250 · Dhammapada 253 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp253](https://suttacentral.net/dhp235-255/en/sujato#dhp253:1)
 **Speaker:** The Buddha · occasion: Ujjhānasaññittheravatthu
@@ -6834,7 +6834,7 @@ Rất xa lậu hoặc diệt.
 
 ---
 
-## Day 251 · dhp186 · Craving
+## Day 251 · Dhammapada 186 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp186](https://suttacentral.net/dhp179-196/en/sujato#dhp186:1)
 **Speaker:** The Buddha · occasion: Anabhiratabhikkhuvatthu
@@ -6860,7 +6860,7 @@ Biết vậy là bậc trí.
 
 ---
 
-## Day 252 · dhp201 · Happiness & Peace
+## Day 252 · Dhammapada 201 · Happiness & Peace
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp201](https://suttacentral.net/dhp197-208/en/sujato#dhp201:1)
 **Speaker:** The Buddha · occasion: Kosalaraññoparājayavatthu
@@ -6888,7 +6888,7 @@ Bỏ sau mọi thắng bại.
 
 # Week 37
 
-## Day 253 · dhp129 · Loving-kindness
+## Day 253 · Dhammapada 129 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp129](https://suttacentral.net/dhp129-145/en/sujato#dhp129:1)
 **Speaker:** The Buddha · occasion: Chabbaggiyabhikkhuvatthu
@@ -6914,7 +6914,7 @@ Không giết, không bảo giết.
 
 ---
 
-## Day 254 · dhp4 · Anger & Forbearance
+## Day 254 · Dhammapada 4 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp4](https://suttacentral.net/dhp1-20/en/sujato#dhp4:1)
 **Speaker:** The Buddha
@@ -6940,7 +6940,7 @@ Hận thù được tự nguôi.
 
 ---
 
-## Day 255 · dhp67 · Karma
+## Day 255 · Dhammapada 67 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp67](https://suttacentral.net/dhp60-75/en/sujato#dhp67:1)
 **Speaker:** The Buddha · occasion: Kassakavatthu
@@ -6966,7 +6966,7 @@ Lãnh chịu quả dị thục.
 
 ---
 
-## Day 256 · dhp280 · Effort
+## Day 256 · Dhammapada 280 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp280](https://suttacentral.net/dhp273-289/en/sujato#dhp280:1)
 **Speaker:** The Buddha · occasion: Padhānakammikatissattheravatthu
@@ -6992,7 +6992,7 @@ Với trí tuệ thụ động, Sao tìm được chánh đạo?
 
 ---
 
-## Day 257 · dhp135 · Impermanence & Death
+## Day 257 · Dhammapada 135 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp135](https://suttacentral.net/dhp129-145/en/sujato#dhp135:1)
 **Speaker:** The Buddha · occasion: Uposathikaitthīnaṁvatthu
@@ -7018,7 +7018,7 @@ Lùa người đến mạng chung.
 
 ---
 
-## Day 258 · dhp381 · Faith & Refuge
+## Day 258 · Dhammapada 381 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp381](https://suttacentral.net/dhp360-382/en/sujato#dhp381:1)
 **Speaker:** The Buddha · occasion: Vakkalittheravatthu
@@ -7044,7 +7044,7 @@ Các hạnh an tịnh lạc.
 
 ---
 
-## Day 259 · dhp327 · Heedfulness
+## Day 259 · Dhammapada 327 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp327](https://suttacentral.net/dhp320-333/en/sujato#dhp327:1)
 **Speaker:** The Buddha · occasion: Pāveyyakahatthivatthu
@@ -7072,7 +7072,7 @@ Như voi bị sa lầy.
 
 # Week 38
 
-## Day 260 · dhp206 · Friends & Company
+## Day 260 · Dhammapada 206 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp206](https://suttacentral.net/dhp197-208/en/sujato#dhp206:1)
 **Speaker:** The Buddha · occasion: Sakkavatthu
@@ -7098,7 +7098,7 @@ Thường thường được an lạc.
 
 ---
 
-## Day 261 · dhp83 · Contentment & Letting go
+## Day 261 · Dhammapada 83 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp83](https://suttacentral.net/dhp76-89/en/sujato#dhp83:1)
 **Speaker:** The Buddha · occasion: Pañcasatabhikkhuvatthu
@@ -7124,7 +7124,7 @@ Bậc trí không vui buồn.
 
 ---
 
-## Day 262 · dhp1 · Mind
+## Day 262 · Dhammapada 1 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp1](https://suttacentral.net/dhp1-20/en/sujato#dhp1:1)
 **Speaker:** The Buddha · occasion: Cakkhupālattheravatthu
@@ -7156,7 +7156,7 @@ Như xe, chân vật kéo.
 
 ---
 
-## Day 263 · dhp74 · Fools & Ignorance
+## Day 263 · Dhammapada 74 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp74](https://suttacentral.net/dhp60-75/en/sujato#dhp74:1)
 **Speaker:** The Buddha
@@ -7188,7 +7188,7 @@ Dục và mạn tăng trưởng.
 
 ---
 
-## Day 264 · dhp11 · Wisdom
+## Day 264 · Dhammapada 11 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp11](https://suttacentral.net/dhp1-20/en/sujato#dhp11:1)
 **Speaker:** The Buddha · occasion: Sāriputtattheravatthu
@@ -7214,7 +7214,7 @@ do tà tư, tà hạnh.
 
 ---
 
-## Day 265 · dhp102 · Speech
+## Day 265 · Dhammapada 102 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp102](https://suttacentral.net/dhp100-115/en/sujato#dhp102:1)
 **Speaker:** The Buddha · occasion: Kuṇḍalakesitherīvatthu
@@ -7240,7 +7240,7 @@ Nghe xong, được tịnh lạc.
 
 ---
 
-## Day 266 · dhp384 · Path to Freedom
+## Day 266 · Dhammapada 384 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp384](https://suttacentral.net/dhp383-423/en/sujato#dhp384:1)
 **Speaker:** The Buddha · occasion: Sambahulabhikkhuvatthu
@@ -7268,7 +7268,7 @@ Mọi kiết sử dứt sạch.
 
 # Week 39
 
-## Day 267 · dhp19 · Dhamma & Teachers
+## Day 267 · Dhammapada 19 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp19](https://suttacentral.net/dhp1-20/en/sujato#dhp19:1)
 **Speaker:** The Buddha · occasion: Dvesahāyakabhikkhuvatthu
@@ -7294,7 +7294,7 @@ Không phần Sa môn hạnh.
 
 ---
 
-## Day 268 · dhp104–105 · Self-mastery
+## Day 268 · Dhammapada 104–105 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp104–105](https://suttacentral.net/dhp100-115/en/sujato#dhp104:1)
 **Speaker:** The Buddha · occasion: Anatthapucchakabrāhmaṇavatthu
@@ -7335,7 +7335,7 @@ Người tự thắng như vậy.
 
 ---
 
-## Day 269 · dhp270 · Loving-kindness
+## Day 269 · Dhammapada 270 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp270](https://suttacentral.net/dhp256-272/en/sujato#dhp270:1)
 **Speaker:** The Buddha · occasion: Bālisikavatthu
@@ -7361,7 +7361,7 @@ Mới được gọi Hiền thánh.
 
 ---
 
-## Day 270 · dhp344 · Craving
+## Day 270 · Dhammapada 344 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp344](https://suttacentral.net/dhp334-359/en/sujato#dhp344:1)
 **Speaker:** The Buddha · occasion: Vibbhantabhikkhuvatthu
@@ -7387,7 +7387,7 @@ Nên xem người như vậy,
 
 ---
 
-## Day 271 · dhp25 · Effort
+## Day 271 · Dhammapada 25 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp25](https://suttacentral.net/dhp21-32/en/sujato#dhp25:1)
 **Speaker:** The Buddha · occasion: Cūḷapanthakavatthu
@@ -7413,7 +7413,7 @@ Nước lụt khó ngập tràn.
 
 ---
 
-## Day 272 · dhp212 · Contentment & Letting go
+## Day 272 · Dhammapada 212 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp212](https://suttacentral.net/dhp209-220/en/sujato#dhp212:1)
 **Speaker:** The Buddha · occasion: Aññatarakuṭumbikavatthu
@@ -7439,7 +7439,7 @@ Không sầu, đâu sợ hãi?
 
 ---
 
-## Day 273 · dhp96 · Happiness & Peace
+## Day 273 · Dhammapada 96 · Happiness & Peace
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp96](https://suttacentral.net/dhp90-99/en/sujato#dhp96:1)
 **Speaker:** The Buddha · occasion: Kosambivāsitissattherasāmaṇeravatthu
@@ -7467,7 +7467,7 @@ Tịnh lạc là vị ấy.
 
 # Week 40
 
-## Day 274 · dhp320 · Anger & Forbearance
+## Day 274 · Dhammapada 320 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp320](https://suttacentral.net/dhp320-333/en/sujato#dhp320:1)
 **Speaker:** The Buddha · occasion: Attadantavatthu
@@ -7493,7 +7493,7 @@ Chịu đựng mọi phỉ báng.
 
 ---
 
-## Day 275 · dhp363 · Speech
+## Day 275 · Dhammapada 363 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp363](https://suttacentral.net/dhp360-382/en/sujato#dhp363:1)
 **Speaker:** The Buddha · occasion: Kokālikavatthu
@@ -7519,7 +7519,7 @@ Lời lẽ dịu ngọt ngào.
 
 ---
 
-## Day 276 · dhp53 · Virtue & Conduct
+## Day 276 · Dhammapada 53 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp53](https://suttacentral.net/dhp44-59/en/sujato#dhp53:1)
 **Speaker:** The Buddha · occasion: Visākhāvatthu
@@ -7545,7 +7545,7 @@ Làm được nhiều thiện sự.
 
 ---
 
-## Day 277 · dhp376 · Friends & Company
+## Day 277 · Dhammapada 376 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp376](https://suttacentral.net/dhp360-382/en/sujato#dhp376:1)
 **Speaker:** The Buddha
@@ -7577,7 +7577,7 @@ Sẽ dứt mọi khổ đau.
 
 ---
 
-## Day 278 · dhp379 · Self-mastery
+## Day 278 · Dhammapada 379 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp379](https://suttacentral.net/dhp360-382/en/sujato#dhp379:1)
 **Speaker:** The Buddha · occasion: Naṅgalakulattheravatthu
@@ -7603,7 +7603,7 @@ Chánh niệm trú an lạc.
 
 ---
 
-## Day 279 · dhp62 · Fools & Ignorance
+## Day 279 · Dhammapada 62 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp62](https://suttacentral.net/dhp60-75/en/sujato#dhp62:1)
 **Speaker:** The Buddha · occasion: Ānandaseṭṭhivatthu
@@ -7629,7 +7629,7 @@ Con đâu, tài sản đâu?
 
 ---
 
-## Day 280 · dhp93 · Path to Freedom
+## Day 280 · Dhammapada 93 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp93](https://suttacentral.net/dhp90-99/en/sujato#dhp93:1)
 **Speaker:** The Buddha · occasion: Anuruddhattheravatthu
@@ -7663,7 +7663,7 @@ Dấu chân thật khó tìm.
 
 # Week 41
 
-## Day 281 · dhp293 · Meditation
+## Day 281 · Dhammapada 293 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp293](https://suttacentral.net/dhp290-305/en/sujato#dhp293:1)
 **Speaker:** The Buddha
@@ -7695,7 +7695,7 @@ Lậu hoặc được tiêu trừ.
 
 ---
 
-## Day 282 · dhp68 · Karma
+## Day 282 · Dhammapada 68 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp68](https://suttacentral.net/dhp60-75/en/sujato#dhp68:1)
 **Speaker:** The Buddha · occasion: Sumanamālākāravatthu
@@ -7721,7 +7721,7 @@ Hưởng thọ quả dị thục.
 
 ---
 
-## Day 283 · dhp128 · Impermanence & Death
+## Day 283 · Dhammapada 128 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp128](https://suttacentral.net/dhp116-128/en/sujato#dhp128:1)
 **Speaker:** The Buddha · occasion: Suppabuddhasakyavatthu
@@ -7747,7 +7747,7 @@ Trốn khỏi tay thần chết.
 
 ---
 
-## Day 284 · dhp304 · True Worth
+## Day 284 · Dhammapada 304 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp304](https://suttacentral.net/dhp290-305/en/sujato#dhp304:1)
 **Speaker:** The Buddha · occasion: Cūḷasubhaddāvatthu
@@ -7773,7 +7773,7 @@ Như tên bắn đêm đen.
 
 ---
 
-## Day 285 · dhp412 · Purity
+## Day 285 · Dhammapada 412 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp412](https://suttacentral.net/dhp383-423/en/sujato#dhp412:1)
 **Speaker:** The Buddha · occasion: Revatattheravatthu
@@ -7799,7 +7799,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 286 · dhp28 · Wisdom
+## Day 286 · Dhammapada 28 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp28](https://suttacentral.net/dhp21-32/en/sujato#dhp28:1)
 **Speaker:** The Buddha · occasion: Mahākassapattheravatthu
@@ -7831,7 +7831,7 @@ Nhìn kẻ ngu, đất bằng.
 
 ---
 
-## Day 287 · dhp392 · Dhamma & Teachers
+## Day 287 · Dhammapada 392 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp392](https://suttacentral.net/dhp383-423/en/sujato#dhp392:1)
 **Speaker:** The Buddha · occasion: Sāriputtattheravatthu
@@ -7859,7 +7859,7 @@ Như phạm chí thờ lửa.
 
 # Week 42
 
-## Day 288 · dhp43 · Mind
+## Day 288 · Dhammapada 43 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp43](https://suttacentral.net/dhp33-43/en/sujato#dhp43:1)
 **Speaker:** The Buddha · occasion: Soreyyavatthu
@@ -7885,7 +7885,7 @@ Làm được tốt đẹp hơn.
 
 ---
 
-## Day 289 · dhp296 · Faith & Refuge
+## Day 289 · Dhammapada 296 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp296](https://suttacentral.net/dhp290-305/en/sujato#dhp296:1)
 **Speaker:** The Buddha · occasion: Dārusākaṭikaputtavatthu
@@ -7911,7 +7911,7 @@ Thường tưởng niệm Phật-đà.
 
 ---
 
-## Day 290 · dhp22 · Heedfulness
+## Day 290 · Dhammapada 22 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp22](https://suttacentral.net/dhp21-32/en/sujato#dhp22:1)
 **Speaker:** The Buddha
@@ -7937,7 +7937,7 @@ An vui hạnh bậc Thánh.
 
 ---
 
-## Day 291 · dhp302 · Effort
+## Day 291 · Dhammapada 302 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp302](https://suttacentral.net/dhp290-305/en/sujato#dhp302:1)
 **Speaker:** The Buddha · occasion: Vajjiputtakabhikkhuvatthu
@@ -7969,7 +7969,7 @@ Chớ chạy theo đau khổ.
 
 ---
 
-## Day 292 · dhp367 · Contentment & Letting go
+## Day 292 · Dhammapada 367 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp367](https://suttacentral.net/dhp360-382/en/sujato#dhp367:1)
 **Speaker:** The Buddha · occasion: Pañcaggadāyakabrāhmaṇavatthu
@@ -7995,7 +7995,7 @@ Thật xứng danh Tỳ-kheo.
 
 ---
 
-## Day 293 · dhp342 · Craving
+## Day 293 · Dhammapada 342 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp342](https://suttacentral.net/dhp334-359/en/sujato#dhp342:1)
 **Speaker:** The Buddha
@@ -8021,7 +8021,7 @@ Chịu khổ đau dài dài.
 
 ---
 
-## Day 294 · dhp97 · Path to Freedom
+## Day 294 · Dhammapada 97 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 7. The Perfected Ones (Arahantavagga) · [dhp97](https://suttacentral.net/dhp90-99/en/sujato#dhp97:1)
 **Speaker:** The Buddha · occasion: Sāriputtattheravatthu
@@ -8049,7 +8049,7 @@ Vị ấy thật tối thượng.
 
 # Week 43
 
-## Day 295 · dhp321 · Anger & Forbearance
+## Day 295 · Dhammapada 321 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp321](https://suttacentral.net/dhp320-333/en/sujato#dhp321:1)
 **Speaker:** The Buddha
@@ -8075,7 +8075,7 @@ Chịu đựng mọi phỉ báng.
 
 ---
 
-## Day 296 · dhp64 · Fools & Ignorance
+## Day 296 · Dhammapada 64 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp64](https://suttacentral.net/dhp60-75/en/sujato#dhp64:1)
 **Speaker:** The Buddha · occasion: Udāyittheravatthu
@@ -8101,7 +8101,7 @@ Như muỗng với vị canh.
 
 ---
 
-## Day 297 · dhp150 · Impermanence & Death
+## Day 297 · Dhammapada 150 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp150](https://suttacentral.net/dhp146-156/en/sujato#dhp150:1)
 **Speaker:** The Buddha · occasion: Janapadakalyāṇīrūpanandātherīvatthu
@@ -8127,7 +8127,7 @@ Mạn, lừa đảo chất chứa.
 
 ---
 
-## Day 298 · dhp357 · Generosity
+## Day 298 · Dhammapada 357 · Generosity
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp357](https://suttacentral.net/dhp334-359/en/sujato#dhp357:1)
 **Speaker:** The Buddha
@@ -8153,7 +8153,7 @@ Do vậy được quả lớn.
 
 ---
 
-## Day 299 · dhp194 · Happiness & Peace
+## Day 299 · Dhammapada 194 · Happiness & Peace
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp194](https://suttacentral.net/dhp179-196/en/sujato#dhp194:1)
 **Speaker:** The Buddha · occasion: Sambahulabhikkhuvatthu
@@ -8179,7 +8179,7 @@ Hòa hợp tu, vui thay!
 
 ---
 
-## Day 300 · dhp145 · Self-mastery
+## Day 300 · Dhammapada 145 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp145](https://suttacentral.net/dhp129-145/en/sujato#dhp145:1)
 **Speaker:** The Buddha · occasion: Sukhasāmaṇeravatthu
@@ -8205,7 +8205,7 @@ Bậc tự điều, điều thân.
 
 ---
 
-## Day 301 · dhp124 · Virtue & Conduct
+## Day 301 · Dhammapada 124 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp124](https://suttacentral.net/dhp116-128/en/sujato#dhp124:1)
 **Speaker:** The Buddha · occasion: Kukkuṭamittanesādavatthu
@@ -8233,7 +8233,7 @@ Không làm, không có ác.
 
 # Week 44
 
-## Day 302 · dhp26 · Heedfulness
+## Day 302 · Dhammapada 26 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp26](https://suttacentral.net/dhp21-32/en/sujato#dhp26:1)
 **Speaker:** The Buddha · occasion: Bālanakkhattasaṅghuṭṭhavatthu
@@ -8259,7 +8259,7 @@ Như giữ tài sản quý.
 
 ---
 
-## Day 303 · dhp34 · Mind
+## Day 303 · Dhammapada 34 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp34](https://suttacentral.net/dhp33-43/en/sujato#dhp34:1)
 **Speaker:** The Buddha
@@ -8285,7 +8285,7 @@ Hãy đoạn thế lực Ma.
 
 ---
 
-## Day 304 · dhp78 · Friends & Company
+## Day 304 · Dhammapada 78 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp78](https://suttacentral.net/dhp76-89/en/sujato#dhp78:1)
 **Speaker:** The Buddha · occasion: Channattheravatthu
@@ -8311,7 +8311,7 @@ Hãy thân bậc thượng nhân.
 
 ---
 
-## Day 305 · dhp225 · Loving-kindness
+## Day 305 · Dhammapada 225 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp225](https://suttacentral.net/dhp221-234/en/sujato#dhp225:1)
 **Speaker:** The Buddha · occasion: Buddhapitubrāhmaṇavatthu
@@ -8337,7 +8337,7 @@ Thân thường được chế ngự
 
 ---
 
-## Day 306 · dhp301 · Meditation
+## Day 306 · Dhammapada 301 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp301](https://suttacentral.net/dhp290-305/en/sujato#dhp301:1)
 **Speaker:** The Buddha
@@ -8363,7 +8363,7 @@ Vô luận ngày hay đêm,
 
 ---
 
-## Day 307 · dhp100 · Speech
+## Day 307 · Dhammapada 100 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp100](https://suttacentral.net/dhp100-115/en/sujato#dhp100:1)
 **Speaker:** The Buddha · occasion: Tambadāṭhikacoraghātakavatthu
@@ -8389,7 +8389,7 @@ Nghe xong, được tịnh lạc.
 
 ---
 
-## Day 308 · dhp20 · Dhamma & Teachers
+## Day 308 · Dhammapada 20 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp20](https://suttacentral.net/dhp1-20/en/sujato#dhp20:1)
 **Speaker:** The Buddha
@@ -8423,7 +8423,7 @@ Dự phần Sa môn hạnh.
 
 # Week 45
 
-## Day 309 · dhp369 · Purity
+## Day 309 · Dhammapada 369 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp369](https://suttacentral.net/dhp360-382/en/sujato#dhp369:1)
 **Speaker:** The Buddha
@@ -8449,7 +8449,7 @@ Tất chứng đạt Niết-bàn.
 
 ---
 
-## Day 310 · dhp352 · True Worth
+## Day 310 · Dhammapada 352 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp352](https://suttacentral.net/dhp334-359/en/sujato#dhp352:1)
 **Speaker:** The Buddha
@@ -8481,7 +8481,7 @@ Vị như vậy được gọi, Bậc Ðại trí, đại nhân.
 
 ---
 
-## Day 311 · dhp107 · Faith & Refuge
+## Day 311 · Dhammapada 107 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp107](https://suttacentral.net/dhp100-115/en/sujato#dhp107:1)
 **Speaker:** The Buddha · occasion: Sāriputtattherassa bhāgineyyavatthu
@@ -8513,7 +8513,7 @@ Hơn trăm năm tế tự.
 
 ---
 
-## Day 312 · dhp278 · Wisdom
+## Day 312 · Dhammapada 278 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp278](https://suttacentral.net/dhp273-289/en/sujato#dhp278:1)
 **Speaker:** The Buddha · occasion: Dukkhalakkhaṇavatthu
@@ -8539,7 +8539,7 @@ Chính con đường thanh tịnh.
 
 ---
 
-## Day 313 · dhp240 · Karma
+## Day 313 · Dhammapada 240 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp240](https://suttacentral.net/dhp235-255/en/sujato#dhp240:1)
 **Speaker:** The Buddha · occasion: Tissattheravatthu
@@ -8565,7 +8565,7 @@ Tự nghiệp dẫn cõi ác.
 
 ---
 
-## Day 314 · dhp27 · Meditation
+## Day 314 · Dhammapada 27 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp27](https://suttacentral.net/dhp21-32/en/sujato#dhp27:1)
 **Speaker:** The Buddha
@@ -8591,7 +8591,7 @@ Không phóng dật, thiền định,
 
 ---
 
-## Day 315 · dhp131 · Loving-kindness
+## Day 315 · Dhammapada 131 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp131](https://suttacentral.net/dhp129-145/en/sujato#dhp131:1)
 **Speaker:** The Buddha · occasion: Sambahulakumārakavatthu
@@ -8619,7 +8619,7 @@ Ai dùng trượng hại người,
 
 # Week 46
 
-## Day 316 · dhp312 · Effort
+## Day 316 · Dhammapada 312 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp312](https://suttacentral.net/dhp306-319/en/sujato#dhp312:1)
 **Speaker:** The Buddha
@@ -8645,7 +8645,7 @@ Sao chứng được quả lớn.
 
 ---
 
-## Day 317 · dhp339 · Craving
+## Day 317 · Dhammapada 339 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp339](https://suttacentral.net/dhp334-359/en/sujato#dhp339:1)
 **Speaker:** The Buddha
@@ -8671,7 +8671,7 @@ Cuốn trôi người tà kiến.
 
 ---
 
-## Day 318 · dhp174 · The World
+## Day 318 · Dhammapada 174 · The World
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp174](https://suttacentral.net/dhp167-178/en/sujato#dhp174:1)
 **Speaker:** The Buddha · occasion: Pesakāradhītāvatthu
@@ -8697,7 +8697,7 @@ Rất ít đi thiên giới.
 
 ---
 
-## Day 319 · dhp386 · Path to Freedom
+## Day 319 · Dhammapada 386 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp386](https://suttacentral.net/dhp383-423/en/sujato#dhp386:1)
 **Speaker:** The Buddha · occasion: Aññatarabrāhmaṇavatthu
@@ -8723,7 +8723,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 320 · dhp183 · Virtue & Conduct
+## Day 320 · Dhammapada 183 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp183](https://suttacentral.net/dhp179-196/en/sujato#dhp183:1)
 **Speaker:** The Buddha · occasion: Ānandattherapañhavatthu
@@ -8749,7 +8749,7 @@ Chính lời chư Phật dạy.
 
 ---
 
-## Day 321 · dhp9 · True Worth
+## Day 321 · Dhammapada 9 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp9](https://suttacentral.net/dhp1-20/en/sujato#dhp9:1)
 **Speaker:** The Buddha · occasion: Devadattavatthu
@@ -8775,7 +8775,7 @@ không xứng áo cà-sa
 
 ---
 
-## Day 322 · dhp31 · Heedfulness
+## Day 322 · Dhammapada 31 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp31](https://suttacentral.net/dhp21-32/en/sujato#dhp31:1)
 **Speaker:** The Buddha · occasion: Aññatarabhikkhuvatthu
@@ -8803,7 +8803,7 @@ Thiêu kiết sử lớn nhỏ.
 
 # Week 47
 
-## Day 323 · dhp101 · Speech
+## Day 323 · Dhammapada 101 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp101](https://suttacentral.net/dhp100-115/en/sujato#dhp101:1)
 **Speaker:** The Buddha · occasion: Bāhiyadārucīriyattheravatthu
@@ -8829,7 +8829,7 @@ Nghe xong, được tịnh lạc.
 
 ---
 
-## Day 324 · dhp362 · Self-mastery
+## Day 324 · Dhammapada 362 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp362](https://suttacentral.net/dhp360-382/en/sujato#dhp362:1)
 **Speaker:** The Buddha · occasion: Haṁsaghātakabhikkhuvatthu
@@ -8855,7 +8855,7 @@ Vui thích nội thiền định,
 
 ---
 
-## Day 325 · dhp364 · Dhamma & Teachers
+## Day 325 · Dhammapada 364 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp364](https://suttacentral.net/dhp360-382/en/sujato#dhp364:1)
 **Speaker:** The Buddha · occasion: Dhammārāmattheravatthu
@@ -8881,7 +8881,7 @@ Không rời bỏ chánh Pháp.
 
 ---
 
-## Day 326 · dhp177 · Generosity
+## Day 326 · Dhammapada 177 · Generosity
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp177](https://suttacentral.net/dhp167-178/en/sujato#dhp177:1)
 **Speaker:** The Buddha · occasion: Asadisadānavatthu
@@ -8907,7 +8907,7 @@ Người trí thích bố thí,
 
 ---
 
-## Day 327 · dhp164 · Fools & Ignorance
+## Day 327 · Dhammapada 164 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp164](https://suttacentral.net/dhp157-166/en/sujato#dhp164:1)
 **Speaker:** The Buddha · occasion: Kālattheravatthu
@@ -8939,7 +8939,7 @@ Mang quả tự hoại diệt.
 
 ---
 
-## Day 328 · dhp279 · Wisdom
+## Day 328 · Dhammapada 279 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp279](https://suttacentral.net/dhp273-289/en/sujato#dhp279:1)
 **Speaker:** The Buddha · occasion: Anattalakkhaṇavatthu
@@ -8965,7 +8965,7 @@ Chính con đường thanh tịnh.
 
 ---
 
-## Day 329 · dhp326 · Mind
+## Day 329 · Dhammapada 326 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp326](https://suttacentral.net/dhp320-333/en/sujato#dhp326:1)
 **Speaker:** The Buddha · occasion: Sānusāmaṇeravatthu
@@ -8993,7 +8993,7 @@ Như cầm móc điều voi.
 
 # Week 48
 
-## Day 330 · dhp117 · Karma
+## Day 330 · Dhammapada 117 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp117](https://suttacentral.net/dhp116-128/en/sujato#dhp117:1)
 **Speaker:** The Buddha · occasion: Seyyasakattheravatthu
@@ -9019,7 +9019,7 @@ Chứa ác, tất chịu khổ.
 
 ---
 
-## Day 331 · dhp297 · Faith & Refuge
+## Day 331 · Dhammapada 297 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp297](https://suttacentral.net/dhp290-305/en/sujato#dhp297:1)
 **Speaker:** The Buddha
@@ -9045,7 +9045,7 @@ Thường tưởng niệm Chánh Pháp.
 
 ---
 
-## Day 332 · dhp407 · Purity
+## Day 332 · Dhammapada 407 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp407](https://suttacentral.net/dhp383-423/en/sujato#dhp407:1)
 **Speaker:** The Buddha · occasion: Mahāpanthakattheravatthu
@@ -9071,7 +9071,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 333 · dhp134 · Happiness & Peace
+## Day 333 · Dhammapada 134 · Happiness & Peace
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp134](https://suttacentral.net/dhp129-145/en/sujato#dhp134:1)
 **Speaker:** The Buddha
@@ -9097,7 +9097,7 @@ Người không còn phẫn nộ.
 
 ---
 
-## Day 334 · dhp221 · Anger & Forbearance
+## Day 334 · Dhammapada 221 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp221](https://suttacentral.net/dhp221-234/en/sujato#dhp221:1)
 **Speaker:** The Buddha · occasion: Rohinīkhattiyakaññāvatthu
@@ -9123,7 +9123,7 @@ Khổ không theo vô sản.
 
 ---
 
-## Day 335 · dhp210 · Contentment & Letting go
+## Day 335 · Dhammapada 210 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp210](https://suttacentral.net/dhp209-220/en/sujato#dhp210:1)
 **Speaker:** The Buddha
@@ -9149,7 +9149,7 @@ Oán phải gặp cũng đau.
 
 ---
 
-## Day 336 · dhp47 · Impermanence & Death
+## Day 336 · Dhammapada 47 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp47](https://suttacentral.net/dhp44-59/en/sujato#dhp47:1)
 **Speaker:** The Buddha · occasion: Viṭaṭūbhavatthu
@@ -9177,7 +9177,7 @@ Như lụt trôi làng ngủ.
 
 # Week 49
 
-## Day 337 · dhp328 · Friends & Company
+## Day 337 · Dhammapada 328 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp328](https://suttacentral.net/dhp320-333/en/sujato#dhp328:1)
 **Speaker:** The Buddha · occasion: Sambahulabhikkhuvatthu
@@ -9203,7 +9203,7 @@ Hoan hỷ sống chánh niệm.
 
 ---
 
-## Day 338 · dhp167 · Heedfulness
+## Day 338 · Dhammapada 167 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp167](https://suttacentral.net/dhp167-178/en/sujato#dhp167:1)
 **Speaker:** The Buddha · occasion: Daharabhikkhuvatthu
@@ -9229,7 +9229,7 @@ Chớ tăng trưởng tục trần.
 
 ---
 
-## Day 339 · dhp218 · Path to Freedom
+## Day 339 · Dhammapada 218 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 16. The Beloved (Piyavagga) · [dhp218](https://suttacentral.net/dhp209-220/en/sujato#dhp218:1)
 **Speaker:** The Buddha · occasion: Ekaanāgāmittheravatthu
@@ -9255,7 +9255,7 @@ Xứng gọi bậc Thượng Lưu.
 
 ---
 
-## Day 340 · dhp204 · Contentment & Letting go
+## Day 340 · Dhammapada 204 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp204](https://suttacentral.net/dhp197-208/en/sujato#dhp204:1)
 **Speaker:** The Buddha · occasion: Pasenadikosalavatthu
@@ -9281,7 +9281,7 @@ Niết-bàn, lạc tối thượng.
 
 ---
 
-## Day 341 · dhp245 · Virtue & Conduct
+## Day 341 · Dhammapada 245 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp245](https://suttacentral.net/dhp235-255/en/sujato#dhp245:1)
 **Speaker:** The Buddha
@@ -9307,7 +9307,7 @@ Trong sạch và sáng suốt.
 
 ---
 
-## Day 342 · dhp195–196 · Faith & Refuge
+## Day 342 · Dhammapada 195–196 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp195–196](https://suttacentral.net/dhp179-196/en/sujato#dhp195:1)
 **Speaker:** The Buddha · occasion: Kassapadasabalassasuvaṇṇacetiyavatthu
@@ -9348,7 +9348,7 @@ Không ai ước lường được.
 
 ---
 
-## Day 343 · dhp79 · Dhamma & Teachers
+## Day 343 · Dhammapada 79 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp79](https://suttacentral.net/dhp76-89/en/sujato#dhp79:1)
 **Speaker:** The Buddha · occasion: Mahākappinattheravatthu
@@ -9376,7 +9376,7 @@ Với pháp bậc Thánh thuyết.
 
 # Week 50
 
-## Day 344 · dhp207 · Friends & Company
+## Day 344 · Dhammapada 207 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp207](https://suttacentral.net/dhp197-208/en/sujato#dhp207:1)
 **Speaker:** The Buddha
@@ -9408,7 +9408,7 @@ Như chung sống bà con.
 
 ---
 
-## Day 345 · dhp314 · Karma
+## Day 345 · Dhammapada 314 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp314](https://suttacentral.net/dhp306-319/en/sujato#dhp314:1)
 **Speaker:** The Buddha · occasion: Issāpakataitthivatthu
@@ -9434,7 +9434,7 @@ Làm xong, không ăn năn.
 
 ---
 
-## Day 346 · dhp387 · Meditation
+## Day 346 · Dhammapada 387 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp387](https://suttacentral.net/dhp383-423/en/sujato#dhp387:1)
 **Speaker:** The Buddha · occasion: Ānandattheravatthu
@@ -9466,7 +9466,7 @@ Chói sáng cả ngày đêm.
 
 ---
 
-## Day 347 · dhp152 · Wisdom
+## Day 347 · Dhammapada 152 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp152](https://suttacentral.net/dhp146-156/en/sujato#dhp152:1)
 **Speaker:** The Buddha · occasion: Lāḷudāyītheravatthu
@@ -9492,7 +9492,7 @@ Nhưng tuệ không tăng trưởng.
 
 ---
 
-## Day 348 · dhp6 · Anger & Forbearance
+## Day 348 · Dhammapada 6 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp6](https://suttacentral.net/dhp1-20/en/sujato#dhp6:1)
 **Speaker:** The Buddha · occasion: Kosambakavatthu
@@ -9518,7 +9518,7 @@ Tranh luận được lắng êm.
 
 ---
 
-## Day 349 · dhp300 · Loving-kindness
+## Day 349 · Dhammapada 300 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp300](https://suttacentral.net/dhp290-305/en/sujato#dhp300:1)
 **Speaker:** The Buddha
@@ -9544,7 +9544,7 @@ Vô luận ngày hay đêm,
 
 ---
 
-## Day 350 · dhp360 · Self-mastery
+## Day 350 · Dhammapada 360 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp360](https://suttacentral.net/dhp360-382/en/sujato#dhp360:1)
 **Speaker:** The Buddha · occasion: Pañcabhikkhuvatthu
@@ -9572,7 +9572,7 @@ Lành thay, phòng hộ lưỡi.
 
 # Week 51
 
-## Day 351 · dhp331 · Happiness & Peace
+## Day 351 · Dhammapada 331 · Happiness & Peace
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp331](https://suttacentral.net/dhp320-333/en/sujato#dhp331:1)
 **Speaker:** The Buddha · occasion: Māravatthu
@@ -9598,7 +9598,7 @@ Vui thay, mọi khổ đoạn.
 
 ---
 
-## Day 352 · dhp14 · Mind
+## Day 352 · Dhammapada 14 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp14](https://suttacentral.net/dhp1-20/en/sujato#dhp14:1)
 **Speaker:** The Buddha
@@ -9624,7 +9624,7 @@ Tham dục không xâm nhập.
 
 ---
 
-## Day 353 · dhp227 · Speech
+## Day 353 · Dhammapada 227 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp227](https://suttacentral.net/dhp221-234/en/sujato#dhp227:1)
 **Speaker:** The Buddha · occasion: Atulaupāsakavatthu
@@ -9656,7 +9656,7 @@ Làm người không bị chê, Thật khó tìm ở đời.
 
 ---
 
-## Day 354 · dhp66 · Fools & Ignorance
+## Day 354 · Dhammapada 66 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp66](https://suttacentral.net/dhp60-75/en/sujato#dhp66:1)
 **Speaker:** The Buddha · occasion: Suppabuddhakuṭṭhivatthu
@@ -9682,7 +9682,7 @@ Phải chịu quả đắng cay.
 
 ---
 
-## Day 355 · dhp249–250 · Purity
+## Day 355 · Dhammapada 249–250 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp249–250](https://suttacentral.net/dhp235-255/en/sujato#dhp249:1)
 **Speaker:** The Buddha · occasion: Tissadaharavatthu
@@ -9729,7 +9729,7 @@ Tất đến được tâm định.
 
 ---
 
-## Day 356 · dhp287 · Impermanence & Death
+## Day 356 · Dhammapada 287 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp287](https://suttacentral.net/dhp273-289/en/sujato#dhp287:1)
 **Speaker:** The Buddha · occasion: Kisāgotamīvatthu
@@ -9755,7 +9755,7 @@ Như lụt trôi hàng ngủ.
 
 ---
 
-## Day 357 · dhp338 · Craving
+## Day 357 · Dhammapada 338 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp338](https://suttacentral.net/dhp334-359/en/sujato#dhp338:1)
 **Speaker:** The Buddha · occasion: Sūkarapotikāvatthu
@@ -9783,7 +9783,7 @@ Khổ này vẫn sanh hoài.
 
 # Week 52
 
-## Day 358 · dhp170 · The World
+## Day 358 · Dhammapada 170 · The World
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp170](https://suttacentral.net/dhp167-178/en/sujato#dhp170:1)
 **Speaker:** The Buddha · occasion: Pañcasatavipassakabhikkhuvatthu
@@ -9809,7 +9809,7 @@ Thần chết không bắt gặp.
 
 ---
 
-## Day 359 · dhp267 · True Worth
+## Day 359 · Dhammapada 267 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp267](https://suttacentral.net/dhp256-272/en/sujato#dhp267:1)
 **Speaker:** The Buddha
@@ -9835,7 +9835,7 @@ Mới xứng danh tỳ-kheo.
 
 ---
 
-## Day 360 · dhp276 · Effort
+## Day 360 · Dhammapada 276 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp276](https://suttacentral.net/dhp273-289/en/sujato#dhp276:1)
 **Speaker:** The Buddha
@@ -9861,7 +9861,7 @@ Thoát trói buộc ác Ma.
 
 ---
 
-## Day 361 · dhp358 · Generosity
+## Day 361 · Dhammapada 358 · Generosity
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp358](https://suttacentral.net/dhp334-359/en/sujato#dhp358:1)
 **Speaker:** The Buddha
@@ -9887,7 +9887,7 @@ Do vậy được quả lớn.
 
 ---
 
-## Day 362 · dhp291 · Loving-kindness
+## Day 362 · Dhammapada 291 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp291](https://suttacentral.net/dhp290-305/en/sujato#dhp291:1)
 **Speaker:** The Buddha · occasion: Kukkuṭaṇḍakhādikāvatthu
@@ -9913,7 +9913,7 @@ Không sao thoát hận thù.
 
 ---
 
-## Day 363 · dhp108 · Faith & Refuge
+## Day 363 · Dhammapada 108 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp108](https://suttacentral.net/dhp100-115/en/sujato#dhp108:1)
 **Speaker:** The Buddha · occasion: Sāriputtatherassa sahāyakabrāhmaṇavatthu
@@ -9939,7 +9939,7 @@ Kính lễ bậc chánh trực.
 
 ---
 
-## Day 364 · dhp378 · Happiness & Peace
+## Day 364 · Dhammapada 378 · Happiness & Peace
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp378](https://suttacentral.net/dhp360-382/en/sujato#dhp378:1)
 **Speaker:** The Buddha · occasion: Santakāyattheravatthu
@@ -9967,7 +9967,7 @@ Xứng danh bậc tịch tịnh.
 
 # Week 53
 
-## Day 365 · dhp113 · Impermanence & Death
+## Day 365 · Dhammapada 113 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 8. The Thousands (Sahassavagga) · [dhp113](https://suttacentral.net/dhp100-115/en/sujato#dhp113:1)
 **Speaker:** The Buddha · occasion: Paṭācārātherīvatthu
@@ -9993,7 +9993,7 @@ Thấy được pháp sinh diệt.
 
 ---
 
-## Day 366 · dhp366 · Contentment & Letting go
+## Day 366 · Dhammapada 366 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp366](https://suttacentral.net/dhp360-382/en/sujato#dhp366:1)
 **Speaker:** The Buddha
@@ -10019,7 +10019,7 @@ Chư thiên khen vị này.
 
 ---
 
-## Day 367 · dhp282 · Meditation
+## Day 367 · Dhammapada 282 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 20. The Path (Maggavagga) · [dhp282](https://suttacentral.net/dhp273-289/en/sujato#dhp282:1)
 **Speaker:** The Buddha · occasion: Poṭṭhilattheravatthu
@@ -10051,7 +10051,7 @@ Khiến trí tuệ tăng trưởng.
 
 ---
 
-## Day 368 · dhp137–140 · Karma
+## Day 368 · Dhammapada 137–140 · Karma
 
 > ⚠ over 350 characters: English 352, Vietnamese 367 (Pali 364, kept as the source). Shorten the translations when preparing this verse.
 
@@ -10124,7 +10124,7 @@ Khi thân hoại mạng chung,
 
 ---
 
-## Day 369 · dhp175 · The World
+## Day 369 · Dhammapada 175 · The World
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp175](https://suttacentral.net/dhp167-178/en/sujato#dhp175:1)
 **Speaker:** The Buddha · occasion: Tiṁsabhikkhuvatthu
@@ -10150,7 +10150,7 @@ Kẻ trí thoát đời này.
 
 ---
 
-## Day 370 · dhp311 · Effort
+## Day 370 · Dhammapada 311 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 22. Hell (Nirayavagga) · [dhp311](https://suttacentral.net/dhp306-319/en/sujato#dhp311:1)
 **Speaker:** The Buddha · occasion: Dubbacabhikkhuvatthu
@@ -10176,7 +10176,7 @@ Tất bị đọa địa ngục.
 
 ---
 
-## Day 371 · dhp251 · Purity
+## Day 371 · Dhammapada 251 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp251](https://suttacentral.net/dhp235-255/en/sujato#dhp251:1)
 **Speaker:** The Buddha · occasion: Pañcaupāsakavatthu
@@ -10204,7 +10204,7 @@ Sông nào bằng sông ái!
 
 # Week 54
 
-## Day 372 · dhp33 · Mind
+## Day 372 · Dhammapada 33 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp33](https://suttacentral.net/dhp33-43/en/sujato#dhp33:1)
 **Speaker:** The Buddha · occasion: Meghiyattheravatthu
@@ -10230,7 +10230,7 @@ Như thợ tên, làm tên.
 
 ---
 
-## Day 373 · dhp70 · Dhamma & Teachers
+## Day 373 · Dhammapada 70 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp70](https://suttacentral.net/dhp60-75/en/sujato#dhp70:1)
 **Speaker:** The Buddha · occasion: Jambukattheravatthu
@@ -10256,7 +10256,7 @@ Người hiểu pháp hữu vi.
 
 ---
 
-## Day 374 · dhp334 · Craving
+## Day 374 · Dhammapada 334 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp334](https://suttacentral.net/dhp334-359/en/sujato#dhp334:1)
 **Speaker:** The Buddha · occasion: Kapilamacchavatthu
@@ -10282,7 +10282,7 @@ Như vượn tham quả rừng.
 
 ---
 
-## Day 375 · dhp32 · Heedfulness
+## Day 375 · Dhammapada 32 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp32](https://suttacentral.net/dhp21-32/en/sujato#dhp32:1)
 **Speaker:** The Buddha · occasion: Nigamavāsitissattheravatthu
@@ -10308,7 +10308,7 @@ Nhất định gần Niết-bàn.
 
 ---
 
-## Day 376 · dhp160 · Self-mastery
+## Day 376 · Dhammapada 160 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp160](https://suttacentral.net/dhp157-166/en/sujato#dhp160:1)
 **Speaker:** The Buddha · occasion: Kumārakassapamātuttherivatthu
@@ -10334,7 +10334,7 @@ Nhờ khéo điều phục mình,
 
 ---
 
-## Day 377 · dhp329 · Friends & Company
+## Day 377 · Dhammapada 329 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp329](https://suttacentral.net/dhp320-333/en/sujato#dhp329:1)
 **Speaker:** The Buddha
@@ -10360,7 +10360,7 @@ Hãy sống riêng cô độc, Như voi sống rừng voi.
 
 ---
 
-## Day 378 · dhp242 · Virtue & Conduct
+## Day 378 · Dhammapada 242 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp242](https://suttacentral.net/dhp235-255/en/sujato#dhp242:1)
 **Speaker:** The Buddha · occasion: Aññatarakulaputtavatthu
@@ -10388,7 +10388,7 @@ Xan tham nhớp kẻ thí,
 
 # Week 55
 
-## Day 379 · dhp60 · Fools & Ignorance
+## Day 379 · Dhammapada 60 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp60](https://suttacentral.net/dhp60-75/en/sujato#dhp60:1)
 **Speaker:** The Buddha · occasion: Aññatarapurisavatthu
@@ -10414,7 +10414,7 @@ Không biết chơn diệu pháp.
 
 ---
 
-## Day 380 · dhp419 · Wisdom
+## Day 380 · Dhammapada 419 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp419](https://suttacentral.net/dhp383-423/en/sujato#dhp419:1)
 **Speaker:** The Buddha · occasion: Vaṅgīsattheravatthu
@@ -10440,7 +10440,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 381 · dhp178 · Path to Freedom
+## Day 381 · Dhammapada 178 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp178](https://suttacentral.net/dhp167-178/en/sujato#dhp178:1)
 **Speaker:** The Buddha · occasion: Anāthapiṇḍikaputtakālavatthu
@@ -10466,7 +10466,7 @@ Quả Dự Lưu tối thắng.
 
 ---
 
-## Day 382 · dhp359 · Generosity
+## Day 382 · Dhammapada 359 · Generosity
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp359](https://suttacentral.net/dhp334-359/en/sujato#dhp359:1)
 **Speaker:** The Buddha
@@ -10492,7 +10492,7 @@ Do vậy được quả lớn.
 
 ---
 
-## Day 383 · dhp406 · Anger & Forbearance
+## Day 383 · Dhammapada 406 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp406](https://suttacentral.net/dhp383-423/en/sujato#dhp406:1)
 **Speaker:** The Buddha · occasion: Sāmaṇerānaṁvatthu
@@ -10518,7 +10518,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 384 · dhp51 · Speech
+## Day 384 · Dhammapada 51 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 4. Flowers (Pupphavagga) · [dhp51](https://suttacentral.net/dhp44-59/en/sujato#dhp51:1)
 **Speaker:** The Buddha · occasion: Chattapāṇiupāsakavatthu
@@ -10544,7 +10544,7 @@ Không làm, không kết quả.
 
 ---
 
-## Day 385 · dhp260 · True Worth
+## Day 385 · Dhammapada 260 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp260](https://suttacentral.net/dhp256-272/en/sujato#dhp260:1)
 **Speaker:** The Buddha · occasion: Lakuṇḍakabhaddiyattheravatthu
@@ -10572,7 +10572,7 @@ Người chỉ tuổi tác cao,
 
 # Week 56
 
-## Day 386 · dhp163 · Virtue & Conduct
+## Day 386 · Dhammapada 163 · Virtue & Conduct
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp163](https://suttacentral.net/dhp157-166/en/sujato#dhp163:1)
 **Speaker:** The Buddha · occasion: Saṅghabhedaparisakkanavatthu
@@ -10598,7 +10598,7 @@ Thật tối thượng khó làm.
 
 ---
 
-## Day 387 · dhp226 · Effort
+## Day 387 · Dhammapada 226 · Effort
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp226](https://suttacentral.net/dhp221-234/en/sujato#dhp226:1)
 **Speaker:** The Buddha · occasion: Puṇṇadāsīvatthu
@@ -10624,7 +10624,7 @@ Mọi lậu hoặc được tiêu.
 
 ---
 
-## Day 388 · dhp299 · Meditation
+## Day 388 · Dhammapada 299 · Meditation
 
 **Source:** Khuddakanikāya › Dhammapada › 21. Miscellaneous (Pakiṇṇakavagga) · [dhp299](https://suttacentral.net/dhp290-305/en/sujato#dhp299:1)
 **Speaker:** The Buddha
@@ -10650,7 +10650,7 @@ Thường tưởng niệm sắc thân.
 
 ---
 
-## Day 389 · dhp222 · Anger & Forbearance
+## Day 389 · Dhammapada 222 · Anger & Forbearance
 
 **Source:** Khuddakanikāya › Dhammapada › 17. Anger (Kodhavagga) · [dhp222](https://suttacentral.net/dhp221-234/en/sujato#dhp222:1)
 **Speaker:** The Buddha · occasion: Aññatarabhikkhuvatthu
@@ -10676,7 +10676,7 @@ Kẻ khác, cầm cương hờ.
 
 ---
 
-## Day 390 · dhp42 · Mind
+## Day 390 · Dhammapada 42 · Mind
 
 **Source:** Khuddakanikāya › Dhammapada › 3. The Mind (Cittavagga) · [dhp42](https://suttacentral.net/dhp33-43/en/sujato#dhp42:1)
 **Speaker:** The Buddha · occasion: Nandagopālakavatthu
@@ -10702,7 +10702,7 @@ Gây ác cho tự thân.
 
 ---
 
-## Day 391 · dhp171 · The World
+## Day 391 · Dhammapada 171 · The World
 
 **Source:** Khuddakanikāya › Dhammapada › 13. The World (Lokavagga) · [dhp171](https://suttacentral.net/dhp167-178/en/sujato#dhp171:1)
 **Speaker:** The Buddha · occasion: Abhayarājakumāravatthu
@@ -10728,7 +10728,7 @@ Kẻ trí nào đắm say.
 
 ---
 
-## Day 392 · dhp153 · Path to Freedom
+## Day 392 · Dhammapada 153 · Path to Freedom
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp153](https://suttacentral.net/dhp146-156/en/sujato#dhp153:1)
 **Speaker:** The Buddha · occasion: Udānavatthu
@@ -10756,7 +10756,7 @@ Khổ thay, phải tái sanh.
 
 # Week 57
 
-## Day 393 · dhp61 · Friends & Company
+## Day 393 · Dhammapada 61 · Friends & Company
 
 **Source:** Khuddakanikāya › Dhammapada › 5. The Fool (Bālavagga) · [dhp61](https://suttacentral.net/dhp60-75/en/sujato#dhp61:1)
 **Speaker:** The Buddha · occasion: Mahākassapasaddhivihārikavatthu
@@ -10782,7 +10782,7 @@ Không làm bạn kẻ ngu.
 
 ---
 
-## Day 394 · dhp157 · Self-mastery
+## Day 394 · Dhammapada 157 · Self-mastery
 
 **Source:** Khuddakanikāya › Dhammapada › 12. The Self (Attavagga) · [dhp157](https://suttacentral.net/dhp157-166/en/sujato#dhp157:1)
 **Speaker:** The Buddha · occasion: Bodhirājakumāravatthu
@@ -10808,7 +10808,7 @@ Phải luôn tỉnh thức.
 
 ---
 
-## Day 395 · dhp345–346 · Craving
+## Day 395 · Dhammapada 345–346 · Craving
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp345–346](https://suttacentral.net/dhp334-359/en/sujato#dhp345:1)
 **Speaker:** The Buddha · occasion: Bandhanāgāravatthu
@@ -10849,7 +10849,7 @@ Bỏ dục lạc, không màng.
 
 ---
 
-## Day 396 · dhp325 · Fools & Ignorance
+## Day 396 · Dhammapada 325 · Fools & Ignorance
 
 **Source:** Khuddakanikāya › Dhammapada › 23. Elephants (Nāgavagga) · [dhp325](https://suttacentral.net/dhp320-333/en/sujato#dhp325:1)
 **Speaker:** The Buddha · occasion: Pasenadikosalavatthu
@@ -10875,7 +10875,7 @@ Kẻ ngu nhập thai mãi.
 
 ---
 
-## Day 397 · dhp356 · Generosity
+## Day 397 · Dhammapada 356 · Generosity
 
 **Source:** Khuddakanikāya › Dhammapada › 24. Craving (Taṇhāvagga) · [dhp356](https://suttacentral.net/dhp334-359/en/sujato#dhp356:1)
 **Speaker:** The Buddha · occasion: Aṅkuravatthu
@@ -10901,7 +10901,7 @@ Do vậy được quả lớn.
 
 ---
 
-## Day 398 · dhp132 · Loving-kindness
+## Day 398 · Dhammapada 132 · Loving-kindness
 
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp132](https://suttacentral.net/dhp129-145/en/sujato#dhp132:1)
 **Speaker:** The Buddha
@@ -10927,7 +10927,7 @@ Không dùng trượng hại người,
 
 ---
 
-## Day 399 · dhp400 · True Worth
+## Day 399 · Dhammapada 400 · True Worth
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp400](https://suttacentral.net/dhp383-423/en/sujato#dhp400:1)
 **Speaker:** The Buddha · occasion: Sāriputtattheravatthu
@@ -10955,7 +10955,7 @@ Ta gọi Bà-la-môn.
 
 # Week 58
 
-## Day 400 · dhp17 · Karma
+## Day 400 · Dhammapada 17 · Karma
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp17](https://suttacentral.net/dhp1-20/en/sujato#dhp17:1)
 **Speaker:** The Buddha · occasion: Devadattavatthu
@@ -10981,7 +10981,7 @@ Nó than: ‘Ta làm ác’
 
 ---
 
-## Day 401 · dhp12 · Wisdom
+## Day 401 · Dhammapada 12 · Wisdom
 
 **Source:** Khuddakanikāya › Dhammapada › 1. Pairs (Yamakavagga) · [dhp12](https://suttacentral.net/dhp1-20/en/sujato#dhp12:1)
 **Speaker:** The Buddha
@@ -11007,7 +11007,7 @@ do chánh tư, chánh hạnh.
 
 ---
 
-## Day 402 · dhp413 · Purity
+## Day 402 · Dhammapada 413 · Purity
 
 **Source:** Khuddakanikāya › Dhammapada › 26. Brahmins (Brāhmaṇavagga) · [dhp413](https://suttacentral.net/dhp383-423/en/sujato#dhp413:1)
 **Speaker:** The Buddha · occasion: Candābhattheravatthu
@@ -11033,7 +11033,7 @@ Ta gọi Bà-la-môn.
 
 ---
 
-## Day 403 · dhp77 · Speech
+## Day 403 · Dhammapada 77 · Speech
 
 **Source:** Khuddakanikāya › Dhammapada › 6. The Astute (Paṇḍitavagga) · [dhp77](https://suttacentral.net/dhp76-89/en/sujato#dhp77:1)
 **Speaker:** The Buddha · occasion: Assajipunabbasukavatthu
@@ -11059,7 +11059,7 @@ Bị người ác không thích.
 
 ---
 
-## Day 404 · dhp21 · Heedfulness
+## Day 404 · Dhammapada 21 · Heedfulness
 
 **Source:** Khuddakanikāya › Dhammapada › 2. Diligence (Appamādavagga) · [dhp21](https://suttacentral.net/dhp21-32/en/sujato#dhp21:1)
 **Speaker:** The Buddha · occasion: Sāmāvatīvatthu
@@ -11085,7 +11085,7 @@ Phóng dật như chết rồi.
 
 ---
 
-## Day 405 · dhp188 · Faith & Refuge
+## Day 405 · Dhammapada 188 · Faith & Refuge
 
 **Source:** Khuddakanikāya › Dhammapada › 14. The Buddhas (Buddhavagga) · [dhp188](https://suttacentral.net/dhp179-196/en/sujato#dhp188:1)
 **Speaker:** The Buddha · occasion: Aggidattabrāhmaṇavatthu
@@ -11111,7 +11111,7 @@ Hoặc vườn cây, đền tháp.
 
 ---
 
-## Day 406 · dhp151 · Dhamma & Teachers
+## Day 406 · Dhammapada 151 · Dhamma & Teachers
 
 **Source:** Khuddakanikāya › Dhammapada › 11. Old Age (Jarāvagga) · [dhp151](https://suttacentral.net/dhp146-156/en/sujato#dhp151:1)
 **Speaker:** The Buddha · occasion: Mallikādevīvatthu
@@ -11139,7 +11139,7 @@ Như vậy bậc chí thiện Nói lên cho bậc thiện.
 
 # Week 59
 
-## Day 407 · dhp198 · Happiness & Peace
+## Day 407 · Dhammapada 198 · Happiness & Peace
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp198](https://suttacentral.net/dhp197-208/en/sujato#dhp198:1)
 **Speaker:** The Buddha
@@ -11165,7 +11165,7 @@ Ta sống, không ốm đau.
 
 ---
 
-## Day 408 · dhp200 · Contentment & Letting go
+## Day 408 · Dhammapada 200 · Contentment & Letting go
 
 **Source:** Khuddakanikāya › Dhammapada › 15. Happiness (Sukhavagga) · [dhp200](https://suttacentral.net/dhp197-208/en/sujato#dhp200:1)
 **Speaker:** The Buddha · occasion: Māravatthu
@@ -11191,7 +11191,7 @@ Như chư thiên Quang Âm.
 
 ---
 
-## Day 409 · dhp235 · Impermanence & Death
+## Day 409 · Dhammapada 235 · Impermanence & Death
 
 **Source:** Khuddakanikāya › Dhammapada › 18. Stains (Malavagga) · [dhp235](https://suttacentral.net/dhp235-255/en/sujato#dhp235:1)
 **Speaker:** The Buddha · occasion: Goghātakaputtavatthu

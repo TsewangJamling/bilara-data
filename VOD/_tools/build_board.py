@@ -24,6 +24,21 @@ seed = int(sys.argv[sys.argv.index("--seed") + 1]) if "--seed" in sys.argv else 
 SEG, BOARD, REJ = (os.path.join(folder, f) for f in ("Segments.md", "Board.md", "Rejected.md"))
 
 LIMIT = 350
+NAMES = {"dhp": "Dhammapada", "ud": "Udāna", "iti": "Itivuttaka", "snp": "Sutta Nipāta"}
+
+def display(uid):
+    """dhp271–272 -> 'Dhammapada 271–272' (copy-ready citation used in headings)."""
+    m = re.match(r"([a-z]+)(.*)", uid)
+    return f"{NAMES.get(m.group(1), m.group(1))} {m.group(2)}" if m else uid
+
+def uid_from_heading(rest):
+    """'Dhammapada 271–272 · Theme' or 'dhp271–272 · Theme' -> 'dhp271–272'."""
+    for pre, name in NAMES.items():
+        if rest.startswith(name + " "):
+            return pre + rest[len(name) + 1:].split(" ")[0]
+    return rest.split(" ")[0]
+
+HEAD = re.compile(r"## Day (\d+) · (.+)")
 
 def section_lengths(body):
     out = {}
@@ -57,10 +72,11 @@ for blk in open(SEG, encoding="utf-8").read().split("\n## ")[1:]:
 fixed, rejected = {}, []          # position -> id ; ids
 if os.path.exists(BOARD):
     for blk in re.split(r"\n(?=## Day \d+ )", open(BOARD, encoding="utf-8").read())[1:]:
-        m = re.match(r"## Day (\d+) · (\S+)", blk)
-        if not m or m.group(2) not in units:
+        m = HEAD.match(blk)
+        uid = uid_from_heading(m.group(2)) if m else None
+        if not m or uid not in units:
             continue
-        day, uid = int(m.group(1)), m.group(2)
+        day = int(m.group(1))
         if re.search(r"^>\s*✘", blk, re.M):
             rejected.append(uid)
         elif re.search(r"^>\s*✔", blk, re.M):
@@ -74,11 +90,11 @@ rejected_all = already_rej | set(rejected)
 marks = {}
 if os.path.exists(BOARD):
     for blk in re.split(r"\n(?=## Day \d+ )", open(BOARD, encoding="utf-8").read())[1:]:
-        m = re.match(r"## Day (\d+) · (\S+)", blk)
+        m = HEAD.match(blk)
         if m:
             ml = [l for l in blk.split("\n") if re.match(r">\s*[✔✘]", l)]
             if ml:
-                marks[m.group(2)] = ml
+                marks[uid_from_heading(m.group(2))] = ml
 
 # ---------- scheduling ----------
 pool = [u for u in order if u not in rejected_all and u not in set(fixed.values())]
@@ -151,7 +167,7 @@ for p in sorted(slot):
     if (p - 1) % 7 == 0:
         out += [f"# Week {(p - 1) // 7 + 1}", ""]
     u = units[slot[p]]
-    out += [f"## Day {p} · {u['id']} · {u['theme']}", ""]
+    out += [f"## Day {p} · {display(u['id'])} · {u['theme']}", ""]
     out += marks.get(u["id"], [])
     if u["id"] in marks:
         out += [""]
