@@ -3,6 +3,10 @@
 
 Usage:  python3 build_board.py <folder with Segments.md> [--seed N]
 
+Length rule: a verse in any translation must be at most 350 characters (spaces and punctuation
+counted, line breaks counted as one space). The Pali source may be longer. Verses whose repo
+translations are over 350 get a warning line on the board, to be shortened when translating.
+
 Rules for the order:
   1. The same theme never appears again within 4 days (at least 5 days apart).
   2. As far as possible every day of a week (7 days) has a different theme.
@@ -18,6 +22,24 @@ import re, os, sys, random, collections
 folder = sys.argv[1]
 seed = int(sys.argv[sys.argv.index("--seed") + 1]) if "--seed" in sys.argv else 1
 SEG, BOARD, REJ = (os.path.join(folder, f) for f in ("Segments.md", "Board.md", "Rejected.md"))
+
+LIMIT = 350
+
+def section_lengths(body):
+    out = {}
+    for m in re.finditer(r"^\*\*(Pali|English|Vietnamese)\*\*[^\n]*\n(.*?)(?=\n\*\*|\Z)", body, re.S | re.M):
+        out[m.group(1)] = len(re.sub(r"\s+", " ", m.group(2)).strip())
+    return out
+
+def length_note(body):
+    L = section_lengths(body)
+    over = {k: v for k, v in L.items() if k != "Pali" and v > LIMIT}
+    if not over:
+        return None
+    note = "> ⚠ over 350 characters: " + ", ".join(f"{k} {v}" for k, v in over.items())
+    if L.get("Pali", 0) > LIMIT:
+        note += f" (Pali {L['Pali']}, kept as the source)"
+    return note + ". Shorten the translations when preparing this verse."
 
 # ---------- read Segments.md ----------
 units = {}          # id -> dict(theme, body, en)
@@ -133,6 +155,9 @@ for p in sorted(slot):
     out += marks.get(u["id"], [])
     if u["id"] in marks:
         out += [""]
+    note = length_note(u["body"])
+    if note:
+        out += [note, ""]
     out += [u["body"], "", "---", ""]
 open(BOARD, "w", encoding="utf-8").write("\n".join(out))
 

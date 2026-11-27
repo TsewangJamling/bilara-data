@@ -10053,6 +10053,8 @@ Khiến trí tuệ tăng trưởng.
 
 ## Day 368 · dhp137–140 · Karma
 
+> ⚠ over 350 characters: English 352, Vietnamese 367 (Pali 364, kept as the source). Shorten the translations when preparing this verse.
+
 **Source:** Khuddakanikāya › Dhammapada › 10. The Rod (Daṇḍavagga) · [dhp137–140](https://suttacentral.net/dhp129-145/en/sujato#dhp137:1)
 **Speaker:** The Buddha · occasion: Mahāmoggallānattheravatthu
 **Theme:** Karma
