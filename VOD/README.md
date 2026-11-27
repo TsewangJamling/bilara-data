@@ -100,3 +100,32 @@ git merge upstream/published
 - Translations: `translation/<language>/<translator>/`
 - Each line has an ID like `dhp183`, the same in Pali and every translation. Always write this ID next to a verse so it can be traced back.
 - Licences can differ by translator and language. Check before reusing a translation. Bhikkhu Sujato's English is CC0.
+
+---
+
+# Part 2: The Dhammapada board
+
+Where things live:
+
+| File | What it is |
+|---|---|
+| `VOD/Dhammapada/Segments.md` | Every Dhammapada verse spoken by the Buddha (409 units; a sentence that runs across verses is kept together, e.g. dhp87–88), with source details, a **Theme**, Pali, English and Vietnamese, copied exactly from the repo. |
+| `VOD/Dhammapada/Board.md` | The same verses shuffled into Day 1, Day 2 ... in weeks of 7. No theme repeats within 4 days, and each week has 7 different themes. |
+| `VOD/Dhammapada/Rejected.md` | Verses I cut, kept for future use. |
+| `VOD/Week 1.md`, `Week 2.md` ... | The 10 verses translated at a time for a week (I need 7; the extra 3 cover rejections). |
+| `VOD/_tools/` | Small scripts that build the files above and check lengths. Ask Claude to run them; no need to open them. |
+
+How I use the board:
+1. **Approve** a day: add a line `> ✔ approved` under its `## Day N` heading. It stays on that day for good.
+2. **Reject** a day: add `> ✘ rejected` under its heading.
+3. Ask Claude to **rebuild the board**. Rejected days move to `Rejected.md`; approved days stay; everything else is reshuffled.
+4. Ask Claude to **translate the next 10 verses**. It writes `Week N.md` with Pali, English, Thai, Burmese, Hindi, Nepali, Vietnamese.
+5. Save to GitHub: `Ctrl+P` → **Git: Commit all changes**, then **Git: Push**.
+
+Languages and sources:
+- Pali, English (Bhikkhu Sujato) and Vietnamese (Thích Minh Châu) come straight from the repo; all SuttaCentral translations are CC0.
+- Thai, Burmese, Hindi and Nepali are Claude's drafts from the Pali, with the English as reference. They are labelled as drafts and should be checked by a fluent reader before use.
+
+Length rule: a verse in any translation is at most **350 characters** (spaces and punctuation counted). The Pali may be longer when the verse needs it to feel complete. If a translation runs over by a few characters, Claude shortens it and keeps the meaning. A verse whose repo translations are over the limit gets a `> ⚠ over 350 characters` line on the board (only dhp137–140 does).
+
+Adding another text later (Udāna, Itivuttaka ...): ask Claude to run the same stages with the new text.
