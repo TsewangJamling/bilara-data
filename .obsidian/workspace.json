@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VOD/Week 1.md",
+                "file": "VOD/Dhammapada/Board.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week 1"
+              "title": "Board"
             }
           }
         ]
@@ -191,10 +191,10 @@
   },
   "active": "b6aed094957cd8eb",
   "lastOpenFiles": [
-    "VOD/Dhammapada/Board.md",
     "VOD/Week 1.md",
-    "VOD/Dhammapada/Rejected.md",
+    "VOD/Dhammapada/Board.md",
     "VOD/Dhammapada/Segments.md",
+    "VOD/Dhammapada/Rejected.md",
     "CONTRIBUTING.md",
     "VOD/_tools/check_lengths.py",
     "VOD/README.md",
