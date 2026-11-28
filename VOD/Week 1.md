@@ -4,7 +4,7 @@ Ten verses translated so that 7 can be used and 3 are spare if you reject some.
 Pali, English and Vietnamese are from the repo (English and Vietnamese with a capital at the start of every line). Thai, Burmese, Hindi and Nepali are Claude drafts and should be checked by a fluent reader. Every translation is at most 350 characters.
 
 ## Day 1 · Dhammapada 271–272 · Path to Freedom
-
+Published on 28/11/2026
 **Source:** Khuddakanikāya › Dhammapada › 19. The Just (Dhammaṭṭhavagga) · [dhp271–272](https://suttacentral.net/dhp256-272/en/sujato#dhp271:1)
 
 **Pali**
@@ -94,7 +94,7 @@ Khi lậu hoặc chưa diệt.
 ---
 
 ## Day 2 · Dhammapada 123 · Virtue & Conduct
-
+Published on 29/11/2026
 **Source:** Khuddakanikāya › Dhammapada › 9. Wickedness (Pāpavagga) · [dhp123](https://suttacentral.net/dhp116-128/en/sujato#dhp123:1)
 
 **Pali**
