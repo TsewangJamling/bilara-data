@@ -116,8 +116,8 @@ Where things live:
 | `VOD/_tools/` | Small scripts that build the files above and check lengths. Ask Claude to run them; no need to open them. |
 
 How I use the board:
-1. **Approve** a day: add a line `> ✔ approved` under its `## Day N` heading. It stays on that day for good.
-2. **Reject** a day: add `> ✘ rejected` under its heading.
+1. **Approve** a day: type a line `> Approved` under its `## Day N` heading. It stays on that day for good.
+2. **Reject** a day: type `> Rejected` under its heading.
 3. Ask Claude to **rebuild the board**. Rejected days move to `Rejected.md`; approved days stay; everything else is reshuffled.
 4. Ask Claude to **translate the next 10 verses**. It writes `Week N.md` with Pali, English, Thai, Burmese, Hindi, Nepali, Vietnamese.
 5. Save to GitHub: `Ctrl+P` → **Git: Commit all changes**, then **Git: Push**.

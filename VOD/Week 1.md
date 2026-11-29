@@ -1,7 +1,7 @@
 # Week 1 · candidates, Days 1–10
 
 Ten verses translated so that 7 can be used and 3 are spare if you reject some.
-Pali, English and Vietnamese are from the repo (English and Vietnamese with a capital at the start of every line). Thai, Burmese, Hindi and Nepali are Claude drafts and should be checked by a fluent reader. Every translation is at most 350 characters.
+Pali, English and Vietnamese are from the repo (English and Vietnamese with a capital at the start of every line). Tibetan, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian, Thai and Burmese are Claude drafts and should be checked by a fluent reader. Every translation is at most 350 characters.
 
 ## Day 1 · Dhammapada 271–272 · Path to Freedom
 Published on 28/11/2026
@@ -31,6 +31,30 @@ Not frequented by ordinary people.
 A mendicant cannot rest confident
 Without attaining the end of defilements.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༢༧༡–༢༧༢
+ཚུལ་ཁྲིམས་བརྟུལ་ཞུགས་ཙམ་གྱིས་མིན།
+མང་དུ་ཐོས་པའི་སྒོ་ནས་ཀྱང་མིན།
+ཏིང་ངེ་འཛིན་ཐོབ་པས་ཀྱང་མིན།
+དབེན་པར་གནས་པས་ཀྱང་མིན།
+
+སོ་སོ་སྐྱེ་བོས་མ་བསྟེན་པའི།
+ངེས་འབྱུང་གི་བདེ་བ་ངས་མྱོང་ཡང་།
+དགེ་སློང་ཟག་པ་ཟད་མ་ཐོབ་བར།
+ཡིད་ཆེས་པར་མི་བྱ།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 271–272
+不僅憑戒禁，
+不僅憑多聞，
+不僅憑得定，
+不僅憑獨處閒居。
+
+我體驗離欲之樂，
+此樂凡夫從未親近。
+比丘啊，漏盡未得之前，
+切莫安心自滿。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद २७१–२७२
 न केवल शील और व्रतों से,
@@ -54,6 +78,30 @@ Without attaining the end of defilements.
 जसलाई साधारण मानिसले सेवन गर्दैनन्।
 भिक्षु ढुक्क नहोस्
 जबसम्म आस्रव क्षय भएको छैन।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 271–272
+不仅凭戒禁，
+不仅凭多闻，
+不仅凭得定，
+不仅凭独处闲居。
+
+我体验离欲之乐，
+此乐凡夫从未亲近。
+比丘啊，漏尽未得之前，
+切莫安心自满。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 271–272
+Не одними обетами и правилами,
+не одной ученостью,
+не обретением сосредоточения,
+не жизнью в уединении —
+
+я познаю счастье отречения,
+не доступное обычным людям.
+Монах, не успокаивайся,
+пока не достиг уничтожения омрачений.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๒๗๑–๒๗๒
@@ -111,6 +159,20 @@ As a merchant with rich cargo and small escort
 Would avoid a dangerous road,
 Or one who loves life would avoid drinking poison.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༡༢༣
+ཚོང་པ་ནོར་མང་གྲོགས་ཉུང་བས།
+ལམ་འཇིགས་སྐྲག་པ་སྤངས་པ་བཞིན།
+འཚོ་འདོད་པས་དུག་སྤངས་པ་ལྟར།
+སྡིག་པ་རྣམས་ལས་རབ་ཏུ་སྤོངས།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 123
+如商人攜重貨而護衛寡少，
+會避開危險之路；
+如貪生之人會避開毒藥，
+也當遠離諸惡。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद १२३
 जैसे अधिक धन वाला, पर थोड़े साथियों वाला व्यापारी
@@ -124,6 +186,20 @@ Or one who loves life would avoid drinking poison.
 खतरनाक बाटो छोड्छ,
 जसरी बाँच्न चाहने मानिसले विष त्याग्छ,
 त्यसैगरी पापहरूबाट टाढा रहनुपर्छ।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 123
+如商人携重货而护卫寡少，
+会避开危险之路；
+如贪生之人会避开毒药，
+也当远离诸恶。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 123
+Как купец с большим грузом и малой охраной
+обходит опасную дорогу,
+как желающий жить избегает яда,
+так избегай дурных поступков.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๑๒๓
@@ -149,7 +225,7 @@ Hãy tránh ác như vậy.
 ---
 
 ## Day 3 · Dhammapada 361 · Self-mastery
-
+Published on 30/11/2026
 **Source:** Khuddakanikāya › Dhammapada › 25. Mendicants (Bhikkhuvagga) · [dhp361](https://suttacentral.net/dhp360-382/en/sujato#dhp361:1)
 
 **Pali**
@@ -170,6 +246,22 @@ Everywhere, restraint is good.
 The mendicant restrained everywhere
 Is released from all suffering.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༣༦༡
+ལུས་ཀྱི་སྡོམ་པ་ལེགས་པ་སྟེ།
+ངག་གི་སྡོམ་པ་ལེགས་པ་ཡིན།
+ཡིད་ཀྱི་སྡོམ་པ་ལེགས་པ་སྟེ།
+གནས་ཀུན་ཏུ་སྡོམ་པ་ལེགས།
+གནས་ཀུན་ཏུ་སྡོམ་པའི་དགེ་སློང་ནི།
+སྡུག་བསྔལ་ཀུན་ལས་རྣམ་པར་གྲོལ།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 361
+身之律儀善，語之律儀亦善，
+意之律儀善，處處律儀皆善。
+比丘處處自律，
+便能解脫一切苦。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद ३६१
 काया का संयम अच्छा है,
@@ -187,6 +279,22 @@ Is released from all suffering.
 सबै ठाउँमा संयम राम्रो हो।
 सबै ठाउँमा संयमी भिक्षु
 सबै दुःखबाट मुक्त हुन्छ।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 361
+身之律仪善，语之律仪亦善，
+意之律仪善，处处律仪皆善。
+比丘处处自律，
+便能解脱一切苦。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 361
+Хорошо — обуздание тела,
+хорошо — обуздание речи,
+хорошо — обуздание ума,
+хорошо — обуздание во всём.
+Монах, всюду обузданный,
+освобождается от всех страданий.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๓๖๑
@@ -235,6 +343,20 @@ Or birth is one a brahmin.
 Those who are truthful and principled:
 They are pure, they are brahmins.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༣༩༣
+སྐྲ་འཁྱིལ་གྱིས་མིན་རིགས་རྒྱུད་མིན།
+སྐྱེས་པས་བྲམ་ཟེ་མི་འགྱུར་ཏེ།
+གང་ལ་བདེན་དང་ཆོས་ཡོད་པ།
+དེ་ནི་གཙང་ཞིང་བྲམ་ཟེ་ཡིན།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 393
+不因結髮，不因姓氏，
+不因出身而成婆羅門。
+誰具真實與正法，
+他即清淨，他即婆羅門。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद ३९३
 न जटा से, न गोत्र से,
@@ -248,6 +370,20 @@ They are pure, they are brahmins.
 न जन्मले कोही ब्राह्मण हुन्छ।
 जसमा सत्य र धर्म छन्,
 त्यही शुद्ध हो, त्यही ब्राह्मण हो।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 393
+不因结发，不因姓氏，
+不因出身而成婆罗门。
+谁具真实与正法，
+他即清净，他即婆罗门。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 393
+Не из-за спутанных волос, не из-за рода,
+не по рождению становятся брахманом.
+В ком есть истина и Дхамма —
+тот чист, тот и есть брахман.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๓๙๓
@@ -290,6 +426,20 @@ Let go of the present, having gone beyond rebirth.
 With your heart freed in every respect,
 You’ll not come again to rebirth and old age.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༣༤༨
+སྔ་མ་གཏང་ཞིང་ཕྱི་མ་གཏང་།
+བར་མ་གཏང་ལ་སྲིད་པའི་ཕ་རོལ་སོན།
+ཀུན་ཏུ་ཡིད་རྣམ་པར་གྲོལ་ན།
+སླར་ཡང་སྐྱེ་བ་དང་རྒ་བར་མི་འགྲོ།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 348
+捨過去，捨未來，
+捨現在，渡越諸有。
+心於一切處得解脫，
+不再受生與老。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद ३४८
 अतीत को छोड़ो, भविष्य को छोड़ो,
@@ -303,6 +453,20 @@ You’ll not come again to rebirth and old age.
 वर्तमानलाई छोड, भवको पार पुग।
 सबै ठाउँमा मुक्त चित्त भएर
 तिमी फेरि जन्म र बुढ्यौलीमा पर्दैनौ।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 348
+舍过去，舍未来，
+舍现在，渡越诸有。
+心于一切处得解脱，
+不再受生与老。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 348
+Оставь прошлое, оставь будущее,
+оставь настоящее, пересекая бытие.
+С умом, свободным во всём,
+ты не вернёшься к рождению и старости.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๓๔๘
@@ -345,6 +509,20 @@ Do it again and again,
 Set your heart on it,
 For piling up goodness is joyful.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༡༡༨
+བསོད་ནམས་བྱ་བར་གལ་ཏེ་སྐྱེས་པས་བྱེད་ན།
+ཡང་ཡང་དེ་ཉིད་བྱ་བར་བྱ།
+དེ་ལ་འདུན་པ་བསྐྱེད་པར་བྱ།
+བསོད་ནམས་བསགས་པ་བདེ་བ་ཡིན།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 118
+若人造作福善，
+當一再而為，
+於中生起樂欲，
+因為積聚福德是樂。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद ११८
 यदि कोई पुण्य करे,
@@ -358,6 +536,20 @@ For piling up goodness is joyful.
 उसले त्यो बारम्बार गरोस्।
 त्यसैमा मन लगाओस्,
 किनकि पुण्यको सञ्चय सुखदायी हुन्छ।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 118
+若人造作福善，
+当一再而为，
+于中生起乐欲，
+因为积聚福德是乐。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 118
+Если человек совершил добро,
+пусть совершает его снова и снова,
+пусть стремится к нему всем сердцем:
+накопление заслуг приносит счастье.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๑๑๘
@@ -400,6 +592,20 @@ Is musky in rut, hard to control.
 Bound, he eats not a morsel,
 For he misses the elephant forest.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༣༢༤
+ནོར་སྐྱོང་ཞེས་བྱ་བའི་གླང་པོ་ཆེ།
+རྒྱགས་ཆུ་འཛག་ཅིང་འདུལ་དཀའ་བ།
+བཅིངས་ན་ཟས་ཀྱི་ཁམ་ཀྱང་མི་ཟ།
+གླང་ཆེན་ནགས་ཚལ་རྟག་ཏུ་དྲན།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 324
+名為「財護」的象，
+發情流汁，難以制伏；
+被縛時，一口食物也不吞，
+只因思念象林。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद ३२४
 धनपालक नाम का हाथी
@@ -413,6 +619,20 @@ For he misses the elephant forest.
 मदमत्त र वशमा राख्न गाह्रो हुन्छ।
 बाँधिएको बेला उसले एक गाँस पनि खाँदैन,
 किनकि उसलाई हात्तीको जङ्गल सम्झना आउँछ।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 324
+名为「财护」的象，
+发情流汁，难以制伏；
+被缚时，一口食物也不吞，
+只因思念象林。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 324
+Слон по имени Дханапала,
+в охоте — едкий, трудноукротимый,
+связанный, не берёт ни куска,
+тоскуя по слоновьему лесу.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๓๒๔
@@ -455,6 +675,20 @@ The people who practice accordingly
 Will cross over
 Death’s dominion so hard to pass.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༨༦
+ཆོས་ནི་ལེགས་པར་བཤད་པ་ལ།
+ཆོས་དང་མཐུན་པར་སྤྱོད་པ་གང་།
+སྐྱེ་བོ་དེ་དག་ཕ་རོལ་འགྲོ།
+འཆི་བདག་ཡུལ་ལས་འདའ་དཀའ་ལས་འདའ།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 86
+法既善說，
+隨法而行之人，
+將渡到彼岸，
+越過難渡的死神領域。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद ८६
 जो लोग भली-भाँति बताए गए धर्म में
@@ -468,6 +702,20 @@ Death’s dominion so hard to pass.
 धर्म अनुसार आचरण गर्छन्,
 तिनीहरूले मृत्युको त्यो क्षेत्र पार गर्नेछन्
 जसलाई पार गर्न अत्यन्त कठिन छ।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 86
+法既善说，
+随法而行之人，
+将渡到彼岸，
+越过难渡的死神领域。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 86
+Когда Учение хорошо изложено,
+люди, что следуют ему,
+переправятся на другой берег,
+через царство смерти, так трудно одолимое.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๘๖
@@ -520,6 +768,29 @@ Beer and wine.
 Right here they dig up
 The root of their own self.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༢༤༦–༢༤༧
+གང་གིས་སྲོག་ཆགས་གསོད་པར་བྱེད།
+བརྫུན་གྱི་ཚིག་ཀྱང་སྨྲ་བར་བྱེད།
+འཇིག་རྟེན་ཁྱེར་པ་མ་བྱིན་ལེན།
+གཞན་གྱི་ཆུང་མ་ལ་ཡང་འགྲོ།
+
+ཆང་འཐུང་བ་ལ་བརྩོན་པའི་མི་གང་ཡིན།
+དེ་ནི་འཇིག་རྟེན་འདི་ཉིད་ཀྱི་ནང་།
+རང་ཉིད་ཀྱི་ནི་རྩ་བ་ཉིད།
+འབྲོལ་ཏེ་འདོན་པར་བྱེད་པ་ཡིན།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 246–247
+世間有人殺害生命、
+說虛妄語、不與而取、
+行邪淫於他人之妻，
+
+並且沉溺於
+飲酒之中，
+此人即在今生
+掘斷自己的根本。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद २४६–२४७
 जो इस संसार में प्राणियों की हत्या करता है,
@@ -535,6 +806,29 @@ The root of their own self.
 परस्त्रीगमन गर्छ,
 र मदिरापानमा लागिरहन्छ,
 त्यसले यहीँ आफ्नै जरा खनिरहेको हुन्छ।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 246–247
+世间有人杀害生命、
+说虚妄语、不与而取、
+行邪淫于他人之妻，
+
+并且沉溺于
+饮酒之中，
+此人即在今生
+掘断自己的根本。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 246–247
+Тот, кто в этом мире убивает живых,
+говорит ложь,
+берёт не данное,
+ходит к чужой жене
+
+и предаётся
+хмельным напиткам, —
+такой человек уже здесь
+подрывает собственные корни.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๒๔๖–๒๔๗
@@ -584,6 +878,20 @@ With what they’ve done or left undone.
 You should only watch yourself,
 What you’ve done or left undone.
 
+**Tibetan** (Claude draft · check with a fluent reader)
+ཆོས་ཚིག ༥༠
+གཞན་གྱི་སྐྱོན་ལ་མི་བལྟ་ཞིང་།
+གཞན་གྱིས་བྱས་མ་བྱས་མི་བལྟ།
+རང་ཉིད་ཁོ་ན་བརྟག་པར་བྱ།
+བྱས་པ་དང་ནི་མ་བྱས་པ་རྣམས།
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+法句經 50
+莫觀他人的過失，
+莫觀他人作與未作；
+只應省察自己，
+己所作與未作。
+
 **Hindi** (Claude draft · check with a fluent reader)
 धम्मपद ५०
 दूसरों के दोषों को मत देखो,
@@ -597,6 +905,20 @@ What you’ve done or left undone.
 तिनले के गरे वा के गरेनन्।
 आफैँलाई मात्र हेर,
 तिमीले के गर्यौ र के गरेनौ।
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+法句经 50
+莫观他人的过失，
+莫观他人作与未作；
+只应省察自己，
+己所作与未作。
+
+**Russian** (Claude draft · check with a fluent reader)
+Дхаммапада 50
+Не выискивай чужих недостатков,
+чужого сделанного и несделанного;
+смотри лишь на себя —
+что сделано и что не сделано тобой.
 
 **Thai** (Claude draft · check with a fluent reader)
 ธรรมบท ๕๐
